@@ -1,0 +1,42 @@
+[
+ {
+  "location": "Table 1",
+  "reply": "OXFBD02 (1) | - | Kd | 683 ± 166 | nM | tandem | ITC\nOXFBD02 (1) | - | pKd | 6.2 | - | tandem | ITC\nOXFBD03 (2) | - | Kd | 675 ± 97.6 | nM | tandem | ITC\nOXFBD03 (2) | - | pKd | 6.2 | - | tandem | ITC\nCompound 3 | - | Kd | 1750 ± 301 | nM | tandem | ITC\nCompound 3 | - | pKd | 5.8 | - | tandem | ITC\nOXFBD04 (4) | - | Kd | 2950 ± 261 | nM | tandem | ITC\nOXFBD04 (4) | - | pKd | 5.5 | - | tandem | ITC\n(+)-JQ1 (5) | - | Kd | 445 ± 106 | nM | tandem | ITC\n(+)-JQ1 (5) | - | pKd | 6.4 | - | tandem | ITC\nI-BET151 (6) | - | Kd | 2830 ± 283 | nM | tandem | ITC\nI-BET151 (6) | - | pKd | 5.5 | - | tandem | ITC\nI-BET151 (6) | - | Kd | 6160 ± 785 | nM | BD2 | ITC\nI-BET151 (6) | - | pKd | 5.2 | - | BD2 | ITC\nBI 2536 (7) | - | Kd | 1990 ± 277 | nM | tandem | ITC\nBI 2536 (7) | - | pKd | 5.7 | - | tandem | ITC\nBI 2536 (7) | - | Kd | 3810 ± 576 | nM | BD2 | ITC\nBI 2536 (7) | - | pKd | 5.4 | - | BD2 | ITC\nI-BET726 (8) | - | Kd | 1520 ± 520 | nM | tandem | ITC\nI-BET726 (8) | - | pKd | 5.8 | - | tandem | ITC\nI-BET726 (8) | - | Kd | 1850 ± 361 | nM | BD2 | ITC\nI-BET726 (8) | - | pKd | 5.7 | - | BD2 | ITC"
+ },
+ {
+  "location": "Table 2",
+  "reply": "I-BET726 (8) | I-BET726 | Kd | 1850 ± 361^a | nM | BD2 | ITC\n9 | 9 | Kd | 701 ± 64.9^d | nM | BD2 | ITC\n10 | 10 | Kd | - | nM | BD2 | ITC\n11 | 11 | Kd | 1180 ± 120^c | nM | BD2 | ITC\n12 | 12 | Kd | 553 ± 9.5^e | nM | BD2 | ITC\n13 | 13 | Kd | 651 ± 12.7^b | nM | BD2 | ITC\n14 | 14 | Kd | 1183 ± 86.7^b | nM | BD2 | ITC\n15 | 15 | Kd | 364 ± 26.3^d | nM | BD2 | ITC\n15 | 15 | Kd | 13.5 ± 2.47^a | nM | BD1 | ITC"
+ },
+ {
+  "location": "Table 3",
+  "reply": "11 | - | Kd | 1180 ± 120 | nM | BD2 | ITC\n13 | - | Kd | 651 ± 12.7 | nM | BD2 | ITC\n14 | - | Kd | 1183 ± 86.7 | nM | BD2 | ITC\n15 | - | Kd | 364 ± 26.3 | nM | BD2 | ITC\n18 | - | EC50 | 2.43 (1.833 - 3.213) | µM | unspecified | unspecified\n20 | - | EC50 | 2.97 (1.912 - 3.671) | µM | unspecified | unspecified\n21 | - | EC50 | 1.81 (1.023 - 2.434) | µM | unspecified | unspecified\n22 | - | EC50 | 3.30 (2.193 - 4.638) | µM | unspecified | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "I-BET726 | I-BET726 | Kd | 364 ± 26.3 | nM | BD2 | ITC\n15 | - | Kd | 364 ± 26.3 | nM | BD2 | ITC\n22 | - | - | - | - | - | -"
+ },
+ {
+  "location": "Text",
+  "reply": "9 | - | Kd | 701 ± 64.9 | nM | BD2 | ITC\n10 | - | - | - | - | BD2 | ITC\nOXFBD02 | OXFBD02 | Kd | 683 ± 166 | nM | tandem | ITC\n(+)-JQ1 | (+)-JQ1 | Kd | 445 ± 106 | nM | tandem | ITC\nOXFBD04 | OXFBD04 | Kd | 2950 ± 261 | nM | tandem | ITC\ncompound 3 | compound 3 | Kd | 1750 ± 301 | nM | tandem | ITC\nI-BET726 | I-BET726 | Kd | 1520 ± 520 | nM | tandem | ITC\nI-BET726 | I-BET726 | Kd | 1850 ± 361 | nM | BD2 | ITC\nI-BET151 | I-BET151 | - | - | - | BD2 | ITC\nBI-2536 | BI-2536 | - | - | - | BD2 | ITC"
+ },
+ {
+  "location": "Text",
+  "reply": "9 | - | Kd | 364 ± 26.3 | nM | BD2 | ITC\n15 | 15 | Kd | 364 ± 26.3 | nM | BD2 | ITC\n9 | - | Kd | n.d. | - | BD1 | unspecified\n15 | 15 | Kd | n.d. | - | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

@@ -1,0 +1,10 @@
+Compound | SmBRD3(1,2) Kd (nM) | SmBRD3(1,2) pKd | SmBRD3(2) Kd (nM) | SmBRD3(2) pKd
+--- | --- | --- | --- | ---
+OXFBD02 (1) | 683 ± 166 | 6.2 | no binding | -
+OXFBD03 (2) | 675 ± 97.6 | 6.2 | no binding | -
+Compound 3 | 1750 ± 301 | 5.8 | no binding | -
+OXFBD04 (4) | 2950 ± 261 | 5.5 | no binding | -
+(+)-JQ1 (5) | 445 ± 106 | 6.4 | no binding | -
+I-BET151 (6) | 2830 ± 283 | 5.5 | 6160 ± 785 | 5.2
+BI 2536 (7) | 1990 ± 277 | 5.7 | 3810 ± 576 | 5.4
+I-BET726 (8) | 1520 ± 520 | 5.8 | 1850 ± 361 | 5.7

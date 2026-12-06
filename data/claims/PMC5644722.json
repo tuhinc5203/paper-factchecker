@@ -1,0 +1,62 @@
+[
+ {
+  "location": "Text",
+  "reply": "Compound 1 | 16 | IC50 | 1.60 μM | BD1 | unspecified  \nCompound 1 | 16 | EC50 | 2.76 μM | BD1 | unspecified  \nCompound 2 | 20 | IC50 | 0.93 μM | BD1 | unspecified  \nCompound 2 | 20 | EC50 | 11.52 μM | BD1 | unspecified  \nCompound 3 | 14 | Kd | 6.80 μM | BD1 | ITC  \nCompound 4 | - | IC50 | 19 nM | BD1 | unspecified  \nCompound 5 | - | IC50 | 70 nM | BD1 | unspecified  \nCompound 6 | - | IC50 | 70 nM | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "NVS-CECR2-1 | NVS-CECR2-1 | IC50 | 47 | nM | CECR2 | unspecified\nNVS-CECR2-1 | NVS-CECR2-1 | Kd | 80 | nM | CECR2 | unspecified\nCompound 7 | Compound 7 | IC50 | 0.17 | μM | CECR2 | unspecified\nCompound 7 | - | Kd | < 0.1 | μM | BRD9 | TR-FRET\nCompound 7 | BRD9 | IC50 | 0.29 | μM | BRD9 | TR-FRET\nAU1 | AU1 | Kd | 2.8 | μM | BPTF | unspecified\nAU1 | - | IC50 | - | - | BPTF | unspecified\nMS7972 | MS7972 | Kd | 19.6 | μM | CBP | unspecified\nIschemin | Ischemin | Kd | 19 | μM | CBP | unspecified\n8 | 8 | Kd | 8 | μM | CBP | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "11 | (R)-2 | Kd | 0.39 | μM | BD1 | AlphaScreen\n11 | (R)-2 | Kd | 1.4 | μM | BD2 | AlphaScreen\n12 | (R)-1 | IC50 | 32.2 | μM | BD1 | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "14 | - | Kd | 0.32 | μM | BD1 | ITC\n14 | - | Kd | 0.35 | μM | BD2 | ITC\nSGC-CBP30 | SGC-CBP30 | Kd | 21 | nM | BD1 | ITC\nSGC-CBP30 | SGC-CBP30 | Kd | 32 | nM | BD2 | ITC\nSGC-CBP30 | SGC-CBP30 | IC50 | 1.54 | μM | BD1 | FRAP"
+ },
+ {
+  "location": "Text",
+  "reply": "PF-CBP1 | - | Kd | 0.19 | μM | BD1 | BROMOscan\nPF-CBP1 | - | Kd | 20 | μM | BD1 | BROMOscan\nISOX-DUAL | ISOX-DUAL | IC50 | 0.65 | μM | BD1 | unspecified\nISOX-DUAL | ISOX-DUAL | IC50 | 1.5 | μM | BD1 | unspecified\ncompound 15 | compound 15 | IC50 | 0.208 | μM | BD1 | unspecified\ncompound 15 | compound 15 | IC50 | 0.343 | μM | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "Oxazepine I-CBP112 | - | Kd | 0.151 μM | CBP | ITC\nOxazepine I-CBP112 | - | Kd | 0.167 μM | p300 | ITC\nOxazepine I-CBP112 | - | Kd | 5.59 μM | BRD4(1) | ITC\nOxazepine I-CBP112 | - | IC50 | 0.6 μM | - | nanoBRET"
+ },
+ {
+  "location": "Text",
+  "reply": "18 | - | Kd | 13 μM | - | BROMOscan\n19 | - | Kd | 29 μM | - | BROMOscan\n20 | - | Kd | 4.2 μM | - | BROMOscan\n21 | - | Kd | 0.3 μM | - | ITC\n22 | - | IC50 | 32 μM | μM | unspecified | TR-FRET\n22 | CPI-637 | IC50 | 30 nM | nM | unspecified | TR-FRET\n22 | CPI-637 | IC50 | 51 nM | nM | unspecified | TR-FRET\n22 | CPI-637 | EC50 | 0.3 μM | μM | unspecified | NanoBRET\n22 | CPI-637 | EC50 | 0.60 μM | μM | unspecified | other"
+ },
+ {
+  "location": "Text",
+  "reply": "LP99 | LP99 | Kd | 99 nM | nM | BD9 | unspecified\nLP99 | LP99 | Kd | 0.91 μM | μM | BD7 | unspecified\nLP99 | LP99 | IC50 | 3.3–6.2 | μM | tandem | NanoBRET"
+ },
+ {
+  "location": "Text",
+  "reply": "I-BRD9 | I-BRD9 | IC50 | 50 | nM | BD9 | TR-FRET\nI-BRD9 | I-BRD9 | IC50 | 1.9 | nM | BD9 | BROMOscan\nI-BRD9 | I-BRD9 | K D | 0.38 | μM | BD9 | BROMOscan\nI-BRD9 | I-BRD9 | IC50 | 80 | nM | BD9 | chemoproteomic\nI-BRD9 | I-BRD9 | IC50 | 0.158 | μM | BD9 | nanoBRET\ncompound 26 | compound 26 | K D | 68 | nM | BD9 | DSF\ncompound 26 | compound 26 | K D | 0.368 | μM | BD7 | DSF\ncompound 26 | compound 26 | ΔT m | 4.5 | °C | BD9 | DSF\ncompound 26 | compound 26 | ΔT m | 5.6 | °C | BD7 | DSF"
+ },
+ {
+  "location": "Text",
+  "reply": "BI-9564 | BI-9564 | Kd | 5.9 | nM | BD9 | unspecified\nBI-7273 | BI-7273 | IC50 | 19 | nM | BD9 | unspecified\nBI-7273 | BI-7273 | IC50 | 0.117 | μM | BD7 | unspecified\nBI-9564 | BI-9564 | Kd | 0.2 | μM | CECR2 | unspecified\nBI-7273 | BI-7273 | Kd | 0.187 | μM | CECR2 | unspecified\nBI-7273 | BI-7273 | IC50 | 3.8–5.1 | μM | unspecified | unspecified\nBI-7273 | BI-7273 | IC50 | ≥ 10 | μM | unspecified | unspecified\nBI-9564 | BI-9564 | Kd | 0.2 | μM | BD9 | unspecified\nBI-9564 | BI-9564 | Kd | 0.2 μM | BD7 | unspecified\nBI-9564 | BI-9564 | Kd | 0.2 μM | BD9 | unspecified\nBI-9564 | BI-9564 | Kd | 0.2 μM | CECR2 | unspecified\nBI-7273 | BI-7273 | IC50 | 1 μM | BD7/9 | FRAP\nBI-7273 | BI-7273 | IC50 | submicromolar | unspecified | nanoBRET"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "TP-472 | - | Kd | 33 | nM | BD9 | NanoBRET\nTP-472 | - | Kd | 0.34 | μM | BD7 | NanoBRET\nTP-472 | - | EC50 | 0.32 | μM | BD9 | NanoBRET\npurine 27 | - | Kd | 0.278 | μM | BD9 | NanoBRET\npurine 27 | - | Kd | 1.4 | μM | BD4(1) | NanoBRET\npurine 27 | - | IC50 | 0.477 | μM | BD9 | NanoBRET\ncompound 28 | - | IC50 | 0.199 | μM | BD9 | TR-FRET\ncompound 28 | - | IC50 | 0.199 | μM | CBP | TR-FRET\ncompound 28 | - | IC50 | 0.158 | μM | BD4(1) | TR-FRET\nGSK6853 | GSK6853 | IC50 | 8 | nM | BD1 | BROMOscan\nGSK6853 | GSK6853 | IC50 | 20 | nM | BD1 | NanoBRET"
+ },
+ {
+  "location": "Text",
+  "reply": "30 | - | Kd | 0.125 | μM | BD1 | NanoBRET\n30 | - | Kd | 0.125 | μM | BD2 | NanoBRET\n31 | - | Kd | 0.316 | μM | BD1 | NanoBRET\n31 | - | Kd | 0.316 | μM | BD2 | NanoBRET\n32 | - | Kd | 8 | nM | BD1 | NanoBRET\n32 | - | Kd | 8 | nM | BD2 | NanoBRET\n32 | - | Kd | 1.3 | nM | BD1 | BROMOScan\n32 | - | Kd | 1 | nM | BD2 | BROMOScan\n32 | - | IC50 | 2.7 | μM | BD1 | NanoBRET\n33 | - | IC50 | 0.13 | μM | BD1 | unspecified\n33 | - | IC50 | 0.18 | μM | BD2 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "GSK2801 | GSK2801 | IC50 | 0.257 | μM | BD1 | AlphaScreen\nGSK2801 | GSK2801 | IC50 | 0.136 | μM | BD2 | AlphaScreen\ncompound 35 | - | Kd | 0.14 | μM | tandem | AlphaScreen\ncompound 35 | - | Kd | 0.22 | μM | tandem | AlphaScreen\nIACS-9571 | IACS-9571 | Kd | 14 | nM | tandem | AlphaScreen\nIACS-9571 | IACS-9571 | Kd | 31 | nM | tandem | AlphaScreen\nIACS-9571 | IACS-9571 | EC50 | 50 | nM | tandem | AlphaScreen\ncompound 36 | - | IC50 | 46 | nM | BD2 | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "PFI-3 | PFI-3 | Kd | 54 nM | nM | BD1 | unspecified\nPFI-3 | PFI-3 | Kd | < 0.1 μM | μM | BD1 | unspecified\nPFI-3 | PFI-3 | Kd | < 0.1 μM | μM | BD2 | unspecified\nCompound 37 | Compound 37 | Kd | 0.126 μM | μM | BD1 | unspecified\nCompound 37 | Compound 37 | Kd | 0.262 μM | μM | BD2 | unspecified\nCompound 37 | Compound 37 | Kd | 0.417 μM | μM | BD1 | unspecified\nCompound 42 | Compound 42 | Kd | - | - | BD1 | unspecified"
+ }
+]

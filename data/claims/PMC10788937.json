@@ -1,0 +1,10 @@
+[
+ {
+  "location": "Table 1",
+  "reply": "(+)-JQ1 | (+)-JQ1 | Kd | 188 | nM | unspecified | unspecified\n(+)-JQ1-F1 | (+)-JQ1-F1 | Kd | 722 | nM | unspecified | unspecified\n(+)-JQ1-F2 | (+)-JQ1-F2 | Kd | 3920 | nM | unspecified | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "(+)-JQ1 | (+)-JQ1 | Ki | 49 | nM | BD1 | AlphaScreen\n(+)-JQ1 | (+)-JQ1 | Ki | 124 | nM | BD2 | AlphaScreen\n(+)-JQ1 | (+)-JQ1 | Ki | 53 | nM | BD1 | AlphaScreen\n(+)-JQ1 | (+)-JQ1 | Ki | 103 | nM | BD2 | AlphaScreen"
+ }
+]

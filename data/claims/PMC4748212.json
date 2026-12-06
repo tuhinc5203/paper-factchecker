@@ -1,0 +1,14 @@
+[
+ {
+  "location": "Table 1",
+  "reply": "(+)JQ1a | - | Kd | 0.049 ± 0.02 | μM | BD1 | ITC\nAlprazolam | - | Kd | 2.46 ± 0.11 | μM | BD1 | ITC\nBzT-7 | - | Kd | 0.64 ± 0.03 | μM | BD1 | ITC"
+ },
+ {
+  "location": "Text",
+  "reply": "BzT-7 | BzT-7 | Kd | 0.64 | μM | BD1 | ITC\nalprazolam | alprazolam | Kd | 2.5 | μM | BD1 | ITC\nJQ1 | JQ1 | Kd | 0.033 | μM | BD1 | ITC"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

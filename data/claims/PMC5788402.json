@@ -1,0 +1,26 @@
+[
+ {
+  "location": "Table 1",
+  "reply": "Brd4BD2 | 8b | Kd | 3 ± 2 | nM | BD2 | ITC\nBrd4BD2 | 9b | Kd | 4 ± 2 | nM | BD2 | ITC\nBrd4BD2 | 10 | Kd | 8 ± 4 | nM | BD2 | ITC\nBrd4BD2 | 5 | Kd | 17 ± 2 | nM | BD2 | ITC\nBrd4BD2 | 6 | Kd | 26 ± 2 | nM | BD2 | ITC\nBrd4BD2 | 7 | Kd | 27 ± 2 | nM | BD2 | ITC\nVCB | 8b | Kd | 116 ± 24 | nM | BD2 | ITC\nVCB | 9b | Kd | 105 ± 24 | nM | BD2 | ITC\nVCB | 10 | Kd | 109 ± 8 | nM | BD2 | ITC\nVCB | 5 | Kd | 147 ± 24 | nM | BD2 | ITC\nVCB | 6 | Kd | 69 ± 8 | nM | BD2 | ITC\nVCB | 7 | Kd | 73 ± 15 | nM | BD2 | ITC\nVCB | Brd4BD2−8b | Kd | 781 ± 60 | nM | BD2 | ITC\nVCB | Brd4BD2–9b | Kd | 228 ± 33 | nM | BD2 | ITC\nVCB | Brd4BD2–10 | Kd | 183 ± 29 | nM | BD2 | ITC\nVCB | Brd4BD2–5 | Kd | 26 ± 7 | nM | BD2 | ITC\nVCB | Brd4BD2–6 | Kd | 9 ± 5 | nM | BD2 | ITC\nVCB | Brd4BD2–7 | Kd | 15 ± 1 | nM | BD2 | ITC"
+ },
+ {
+  "location": "Table 2",
+  "reply": "9 | - | pEC50 | 6.9 | - | BD1 | AlphaScreen\n9 | - | pEC50 | 7.6 | - | BD2 | AlphaScreen\n9 | - | pEC50 | 6.8 | - | BD1 | AlphaScreen\n9 | - | pEC50 | 6.7 | - | BD2 | AlphaScreen\n9 | - | pEC50 | 6.24 ± 0.05 | - | BD1 | AlphaScreen\n9 | - | pEC50 | 6.17 ± 0.03 | - | BD2 | AlphaScreen\n10 | - | pEC50 | 8.1 | - | BD1 | AlphaScreen\n10 | - | pEC50 | 7.5 | - | BD2 | AlphaScreen\n10 | - | pEC50 | 7.08 ± 0.05 | - | BD1 | AlphaScreen\n10 | - | pEC50 | 6.57 ± 0.02 | - | BD2 | AlphaScreen\n5 | - | pEC50 | 7.0 | - | BD1 | AlphaScreen\n5 | - | pEC50 | 7.0 | - | BD2 | AlphaScreen\n5 | - | pEC50 | 6.75 ± 0.03 | - | BD1 | AlphaScreen\n5 | - | pEC50 | 5.84 ± 0.06 | - | BD2 | AlphaScreen\n6 | - | pEC50 | 8.1 | - | BD1 | AlphaScreen\n6 | - | pEC50 | 8.6 | - | BD2 | AlphaScreen\n6 | - | pEC50 | 7.57 ± 0.03 | - | BD1 | AlphaScreen\n6 | - | pEC50 | 6.66 ± 0.05 | - | BD2 | AlphaScreen\n7 | - | pEC50 | 8.4 | - | BD1 | AlphaScreen\n7 | - | pEC50 | 8.0 | - | BD2 | AlphaScreen\n7 | - | pEC50 | 6.91 ± 0.04 | - | BD1 | AlphaScreen\n7 | - | pEC50 | 5.90 ± 0.05 | - | BD2 | AlphaScreen\n11 | - | pEC50 | 9.2 | - | BD1 | AlphaScreen\n11 | - | pEC50 | 9.0 | - | BD2 | AlphaScreen\n11 | - | pEC50 | 7.77 ± 0.06 | - | BD1 | AlphaScreen\n11 | - | pEC50 | 7.46 ± 0.03 | - | BD2 | AlphaScreen\n4 | - | pEC50 | 6.98 ± 0.07 | - | BD1 | AlphaScreen\n4 | - | pEC50 | 6.69 ± 0.06 | - | BD2 | AlphaScreen\n3 | - | pEC50 | 6.48 ± 0.09 | - | BD1 | AlphaScreen\n3 | - | pEC50 | 6.13 ± 0.09 | - | BD2 | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

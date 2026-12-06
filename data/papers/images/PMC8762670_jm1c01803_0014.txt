@@ -1,0 +1,24 @@
+Entry & ref. | Institution(s) | Biological Target, by Type/Class | Fragment Screen Method(s) | Fragment | Lead | Activity Fold Change | Comments
+---|---|---|---|---|---|---|---
+ |  |  |  | MW; cLogP | MW; cLogP |  | 
+ |  |  |  |  | Affinity/Potency (μM); LE LLE; LLEAT | Affinity/Potency (μM); LE LLE; LLEAT |  | 
+ |  |  |  |  | PDB Code | PDB Code |  | 
+ |  |  | PPI – Bromo-domain |  |  |  |  | 
+1727 | GlaxoSmithKline | BRD4 BD2 | Biochemical Assay | [structure] | [structure] | 810 | Fragment hit from HTS screen. Lead is selective for second vs first bromodomains (BD2 vs BD1) for BRD2, BRD3, BRD4 and BRDT.
+ |  |  |  |  | MW 242; ClogP 0.9 | MW 364; ClogP 0.4 |  | 
+ |  |  |  |  | IC50 13; LE 0.37 LLE 4.0; LLEAT 0.41 | IC50 0.016; LE 0.39 LLE 7.4; LLEAT 0.49 |  | 
+ |  |  |  |  | 6ZBOe | 6ZB2e |  | 
+1828 | Chinese Academy of Sciences | BRD4 | Tm | [structure] | [structure] | 7500 | Incorporation of fragment into known BET inhibitor (ABBV075, itself fragment-derived).29 High affinities for other BET bromodomains but >1500-fold selectivity over EP300.
+ |  |  |  |  | MW 227; ClogP 1.6 | MW 460; ClogP 1.6 |  | 
+ |  |  |  |  | IC50 19; LE 0.54 LLE 3.1; LLEAT 0.46 | IC50 0.0026; LE 0.37 LLE 7.0; LLEAT 0.41 |  | 
+ |  |  |  |  | N/A | 6KEEd |  | 
+ |  |  | PPI (Other) |  |  |  |  | 
+1930 | Vanderbilt Univ School of Medicine | WDR5-MYC | NMR (Protein Observed) | [structure] | [structure] | >20000 | WDR5 is a scaffolding protein for the intrinsically disordered MYC. Fragment hit merged with previously reported series.30
+ |  |  |  |  | MW 244; ClogP 3.6 | MW 499; ClogP 3.6 |  | 
+ |  |  |  |  | Kp > 2000; LE < 0.20 LLE < -0.9; LLEAT < 0.04 | Kp 0.10; LE 0.35 LLE 3.4; LLEAT 0.28 |  | 
+ |  |  |  |  | 6UHY | 6UOZ |  | 
+ |  |  | GPCR |  |  |  |  | 
+2031 | Merck | NPBWR1, or GPR7 | Biochemical Assay | [structure] | [structure] | 8300 | Negative allosteric modulator. In the absence of structural information, SAR-by-catalogue and subsequent SAR-driven optimization resulted in potent lead.
+ |  |  |  |  | MW 272; ClogP 2.5 | MW 397; ClogP 5.7 |  | 
+ |  |  |  |  | IC50 250; LE 0.26 LLE 1.1; LLEAT 0.19 | IC50 0.030; LE 0.39 LLE 1.9; LLEAT 0.21 |  | 
+ |  |  |  |  | N/A | N/A |  |

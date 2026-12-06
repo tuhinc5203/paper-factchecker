@@ -1,0 +1,27 @@
+Entry & ref. | Institution(s) | Biological Target, by Type/Class | Fragment Screen Method(s) | Fragment | Lead | Activity Fold Change | Comments
+---|---|---|---|---|---|---|---
+ |  |  |  | MW; cLogP | MW; cLogP |  | 
+ |  |  |  |  | Affinity/Potency (μM); LE LLE; LLEAt | Affinity/Potency (μM); LE LLE; LLEAt |  | 
+ |  |  |  |  | PDB Code | PDB Code |  | 
+ |  |  | Other enzyme |  |  |  |  | 
+12²² | Taisho | DNA gyrase | ITC | [structure] | [structure] | 19000 | Screening of a focused set of fragments based on deconstruction of an HTS hit. Antibacterial activity shown with lead.
+ |  |  |  |  | MW 174; ClogP 0.7 | MW 337; ClogP 1.6 |  | 
+ |  |  |  |  | K₀ 32; LE 0.47 LLE 3.8; LLEAt 0.51 | IC₅₀ 0.0017; LE 0.48 LLE 7.2; LLEAt 0.50 |  | 
+ |  |  |  |  | 6KZVᵈ | 6KZZ |  | 
+13²³ | Univ College London, Univ Oxford, The Francis Crick Institute | Notum carboxy-esterase | X-ray | [structure] | [structure] | 640 | Chemical tool for exploring Wnt signalling in cells.
+ |  |  |  |  | MW 210; ClogP 1.5 | MW 265; ClogP 3.4 |  | 
+ |  |  |  |  | IC₅₀ 12; LE 0.48 LLE 3.4; LLEAt 0.44 | IC₅₀ 0.018; LE 0.62 LLE 4.4; LLEAt 0.46 |  | 
+ |  |  |  |  | 6ZUV | 6ZVL |  | 
+14²⁴ | Univ College London, Univ Oxford, The Francis Crick Institute | Notum carboxy-esterase | Biochemical Assay | [structure] | [structure] | 440 | Focused carboxylic acid fragment library screened. Structure-guided scaffold exploration.
+ |  |  |  |  | MW 191; ClogP 1.5 | MW 294; ClogP 3.3 |  | 
+ |  |  |  |  | IC₅₀ 48; LE 0.42 LLE 2.8; LLEAt 0.38 | IC₅₀ 0.11; LE 0.50 LLE 3.7; LLEAt 0.37 |  | 
+ |  |  |  |  | 6YV2 | 6YSK |  | 
+15²⁵ | Goethe-Univ Frankfurt | Soluble Epoxide Hydrolase | Fragment Derived from Literature | [structure] | [structure] | 250 | Design of dual inhibitors of soluble epoxide hydrolase and LTA4 hydrolase (for the latter target the activity of the hit fragment was 5 μM and improved 9-fold).
+ |  |  |  |  | MW 242; ClogP 3.4 | MW 390; ClogP 4.5 |  | 
+ |  |  |  |  | IC₅₀ 79; LE 0.31 LLE 0.7; LLEAt 0.16 | IC₅₀ 0.32; LE 0.32 LLE 2.0; LLEAt 0.21 |  | 
+ |  |  |  |  | 4Y2T | N/A |  | 
+ |  |  | PPI – Bromo-domain |  |  |  |  | 
+16²⁶ | GlaxoSmithKline | BRD4 | Biochemical Assay | [structure] | [structure] | 1000 | Fragment was merged with benzimidazole series identified via DNA-encoded library technology. Lead (I-BET469) is active against all BET bromodomains.
+ |  |  |  |  | MW 215; ClogP 1.8 | MW 427; ClogP 1.5 |  | 
+ |  |  |  |  | IC₅₀ 13; LE 0.42 LLE 3.1; LLEAt 0.37 | IC₅₀ 0.013; LE 0.35 LLE 6.3; LLEAt 0.39 |  | 
+ |  |  |  |  | 6TQ1 | 6TPZ |  |

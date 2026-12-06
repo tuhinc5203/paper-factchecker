@@ -1,0 +1,4 @@
+cpd | structure | BRD4 BD1 / BD2 FRET pIC50 | BRD4 BD1 LE / LipE^a | fold selectivity | chromLog DpH7.4 | CLND solubility (μg / mL)
+(R)-12 | [structure] | 7.5 / 6.3 | 0.37 / 5.2 | 16 | 2.3 | ≥ 169
+(S)-12 | [structure] | 8.0 / 6.2 | 0.39 / 5.8 | 63 | 2.2 | ≥ 247
+13 | [structure] | 7.2 / 6.4 | 0.39 / 4.5 | 6 | 2.7 | ≥ 142

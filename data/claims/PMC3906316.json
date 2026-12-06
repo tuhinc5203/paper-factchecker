@@ -1,0 +1,18 @@
+[
+ {
+  "location": "Table 1",
+  "reply": "6 | - | pIC50 | 4.7 (4.6–4.8) | - | BD1 | AlphaScreen\n7 | - | pIC50 | 5.7 (5.6–5.8) | - | BD1 | AlphaScreen\n8 | - | pIC50 | 5.9 (5.9–5.9) | - | BD1 | AlphaScreen\n15 | - | pIC50 | 5.3 ± 0.54 | - | BD1 | AlphaScreen\n6 | - | pIC50 | 2.2 ± 0.15 | - | BD1 | AlphaScreen\n7 | - | pIC50 | 5.7 (5.6–5.8) | - | BD1 | AlphaScreen\n8 | - | pIC50 | 5.9 (5.9–5.9) | - | BD1 | AlphaScreen\n15 | - | pIC50 | 5.3 ± 0.54 | - | BD1 | AlphaScreen\n6 | - | pIC50 | 1.7 ± 0.08 | - | BD1 | AlphaScreen\n7 | - | pIC50 | 5.8 (5.6–6) | - | BD1 | AlphaScreen\n8 | - | pIC50 | 5.9 (5.9–5.9) | - | BD1 | AlphaScreen\n15 | - | pIC50 | 4.8 ± 0.061 | - | BD1 | AlphaScreen\n6 | - | pIC50 | 4.3 ± 0.16 | - | BD1 | AlphaScreen\n7 | - | pIC50 | 5.3 ± 0.54 | - | BD1 | AlphaScreen\n8 | - | pIC50 | 5.9 (5.9–5.9) | - | BD1 | AlphaScreen\n15 | - | pIC50 | 5.3 ± 0.54 | - | BD1 | AlphaScreen\n6 | - | pIC50 | 1.4 ± 0.40 | - | BD1 | AlphaScreen\n7 | - | pIC50 | 5.7 (5.6–5.8) | - | BD1 | AlphaScreen\n8 | - | pIC50 | 5.9 (5.9–5.9) | - | BD1 | AlphaScreen\n15 | - | pIC50 | 5.3 ± 0.54 | - | BD1 | AlphaScreen\nR2e | R2e | pIC50 | 0.90 | - | BD1 | AlphaScreen\nR2e | R2e | pIC50 | 0.80 | - | BD1 | AlphaScreen\nR2e | R2e | pIC50 | 0.82 | - | BD1 | AlphaScreen"
+ },
+ {
+  "location": "Table 2",
+  "reply": "50 | BRD4(1) | pIC50 | 6.6 ± 0.49 (2) | - | BD1 | AlphaScreen\n50 | BRD4(1) | pIC50 | 6.8 ± 0.12 (2) | - | BD2 | AlphaScreen\n50 | BRD4(1) | pIC50 | 6.0 ± 0.16 (2) | - | BD1 | AlphaScreen\n50 | BRD4(1) | pIC50 | 5.3 ± 0.014 (2) | - | BD2 | AlphaScreen\n51 | BRD4(1) | pIC50 | 6.5 ± 0.092 (3) | - | BD1 | AlphaScreen\n51 | BRD4(1) | pIC50 | 6.7 ± 0.11 (3) | - | BD2 | AlphaScreen\n51 | BRD4(1) | pIC50 | 6.0 ± 0.11 (2) | - | BD1 | AlphaScreen\n51 | BRD4(1) | pIC50 | 6.2 ± 0.99 (2) | - | BD2 | AlphaScreen\n53 | BRD4(1) | pIC50 | 4.4 ± 0.81 (11) | - | BD1 | AlphaScreen\n53 | BRD4(1) | pIC50 | 4.4 ± 0.38 (9) | - | BD2 | AlphaScreen\n53 | BRD4(1) | pIC50 | 6.0 ± 0.16 (2) | - | BD1 | AlphaScreen\n53 | BRD4(1) | pIC50 | 5.3 ± 0.014 (2) | - | BD2 | AlphaScreen\n55 | BRD4(1) | pIC50 | 2.6 ± 0.099 (6) | - | BD1 | AlphaScreen\n55 | BRD4(1) | pIC50 | 4.4 ± 0.81 (11) | - | BD2 | AlphaScreen\n55 | BRD4(1) | pIC50 | 6.0 ± 0.16 (2) | - | BD1 | AlphaScreen\n55 | BRD4(1) | pIC50 | 5.3 ± 0.014 (2) | - | BD2 | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "12b | - | IC50 | 0.21 ± 0.02 | μM | BD1 | AlphaScreen\n12b | - | IC50 | 1.4 | μM | BD2 | AlphaScreen\n12b | - | IC50 | 0.077 | μM | BD1 | AlphaScreen\n12b | - | IC50 | 0.033 | μM | BD2 | AlphaScreen\n50 | - | IC50 | 0.001 | μM | BD4(1) | AlphaScreen\n50 | - | IC50 | 0.001 | μM | BRD9 | AlphaScreen\n50 | - | IC50 | 0.001 | μM | CECR2 | AlphaScreen\n50 | - | IC50 | 0.001 | μM | CREBBP | AlphaScreen\n51 | - | IC50 | 0.001 | μM | BD4(1) | AlphaScreen\n51 | - | IC50 | 0.001 | μM | BRD9 | AlphaScreen\n51 | - | IC50 | 0.001 | μM | CREBBP | AlphaScreen\n51 | - | IC50 | 0.01 | μM | CECR2 | AlphaScreen\n53 | - | IC50 | 0.001 | μM | BD4(1) | AlphaScreen\n53 | - | IC50 | 0.001 | μM | BRD9 | AlphaScreen\n53 | - | IC50 | 0.001 | μM | CREBBP | AlphaScreen\n53 | - | IC50 | 0.01 | μM | CECR2 | AlphaScreen\n55 | - | IC50 | 0.001 | μM | CECR2 | AlphaScreen\n55 | - | IC50 | 0.001 | μM | BD4(1) | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "location": "Text",
+  "reply": "(-)-OXFBD05 | (-)-OXFBD05 | Kd | 102 ± 10 | nM | BD1 | ITC\n(-)-OXFBD05 | (-)-OXFBD05 | Kd | 102 ± 10 | nM | BD2 | ITC\n(+)-OXFBD05 | (+)-OXFBD05 | Kd | 102 ± 10 | nM | BD1 | ITC\n(+)-OXFBD05 | (+)-OXFBD05 | Kd | 102 ± 10 | nM | BD2 | ITC"
+ },
+ {
+  "location": "Text",
+  "reply": "2 | - | Kd | 102 ± 10 | nM | CREBBP | ITC\n25 | - | Kd | 0.329 ± 0.08 | nM | CREBBP | ITC\n26 | - | Kd | 0.154 ± 0.03 | nM | CREBBP | ITC\n6 | - | Kd | 5.80 ± 0.99 | μM | CREBBP | 1H NMR\n2 | - | Kd | 10.3 ± 1.89 | μM | CREBBP | 1H NMR\n2 | - | Kd | 200 | nM | CREBBP | BROMOscan\n2 | - | Kd | 240 | nM | EP300 | BROMOscan"
+ },
+ {
+  "location": "Text",
+  "reply": "2 | - | Kd | 102 ± 10 nM | nM | BD1 | unspecified\n2 | - | Kd | 102 ± 10 nM | nM | unspecified | unspecified\n(+)-JQ1 | (+)-JQ1 | Kd | 1.2 nM | nM | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

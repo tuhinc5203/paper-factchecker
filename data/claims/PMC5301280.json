@@ -1,0 +1,30 @@
+[
+ {
+  "location": "Table 1",
+  "reply": "7 | - | Kd | 11.5 | μM | unspecified | ITC\n8 | - | Kd | 3.4 | μM | unspecified | ITC\n9 | - | Kd | 3.3 | μM | unspecified | ITC\n10 | - | Kd | 5.1 | μM | unspecified | ITC"
+ },
+ {
+  "location": "Text",
+  "reply": "9 | - | pIC50 | 7.1 | - | BD1 | AlphaScreen\n12 | - | pIC50 | 6.2 | - | BD1 | AlphaScreen\nNSC76484 | - | pIC50 | 6.2 | - | BD2 | AlphaScreen\nNSC356476 | - | pIC50 | 6.2 | - | BD2 | AlphaScreen\nNSC356476 | - | pIC50 | 4.1 | - | PB1(5) | AlphaScreen\nNSC356476 | - | Tm | 1.9 | - | BRD4(2) | AlphaScreen\nNSC76484 | - | Tm | 3.2 | - | BRD4(2) | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "9 | 9 | Kd | 11.5 | μM | BD1 | ITC\n15 | 15 | Kd | 12.9 | μM | BD1 | ITC"
+ },
+ {
+  "location": "Text",
+  "reply": "10 | - | Kd | 3.4 | μM | BD1 | ITC\n11 | - | Kd | 3.3 | μM | BD1 | ITC\n12 | - | Kd | 5.1 | μM | BD1 | ITC"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

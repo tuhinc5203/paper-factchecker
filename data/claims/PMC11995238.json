@@ -1,0 +1,26 @@
+[
+ {
+  "location": "Table",
+  "reply": "5a | - | pIC50 | 6.22 ± 0.05 | - | BD1 | FRET\n5b | - | pIC50 | 5.64 ± 0.05 | - | BD1 | FRET\n12a | - | pIC50 | 7.53 ± 0.12 | - | BD1 | FRET\n12b | - | pIC50 | 6.08 ± 0.34 | - | BD1 | FRET\n13a | - | pIC50 | 7.34 ± 0.04 | - | BD1 | FRET\n13b | - | pIC50 | 6.18 ± 0.05 | - | BD1 | FRET"
+ },
+ {
+  "location": "Table",
+  "reply": "22 | - | pIC50 | 8.27 ± 0.31 | - | BD1 | FRET binding\n23 | - | pIC50 | 6.33 ± 0.03 | - | BD1 | FRET binding\n24 | - | pIC50 | 8.01 ± 0.11 | - | BD1 | FRET binding\n27 | - | pIC50 | 7.63 ± 0.05 | - | BD1 | FRET binding\n28 | - | pIC50 | 7.74 ± 0.12 | - | BD1 | FRET binding"
+ },
+ {
+  "location": "Table",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "BMS-986158 | BMS-986158 | pIC50 | 8.54 | - | BD1 | AlphaScreen\n5a | - | pIC50 | 6.22 | - | BD1 | FRET binding\n5b | - | pIC50 | 5.64 | - | BD1 | FRET binding\n12 | - | pIC50 | 7.74 | - | BD1 | unspecified\n13 | - | pIC50 | 7.74 | - | BD1 | unspecified\n22 | - | IC50 | <10 | nM | BD1 | unspecified\n23 | - | IC50 | <10 | nM | BD1 | unspecified\n24 | - | IC50 | <10 | nM | BD1 | unspecified\n27 | - | IC50 | <10 | nM | BD1 | unspecified\n28 | - | pIC50 | 7.74 | - | BD1 | unspecified\n29 | - | pIC50 | 7.29 ± 0.06 | - | BD1 | unspecified\n30 | - | pIC50 | 7.41 ± 0.03 | - | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "40 | - | pIC50 | 7.98 ± 0.17 | - | BD1 | AlphaScreen\n40 | - | pIC50 | 7.98 ± 0.17 | - | BD2 | AlphaScreen\n44 | 44 | pIC50 | 8.35 ± 0.01 | - | BD1 | AlphaScreen\n44 | 44 | pIC50 | 8.35 ± 0.01 | - | BD2 | AlphaScreen\n45 | 45 | pIC50 | 8.02 ± 0.08 | - | BD1 | AlphaScreen\n45 | 45 | pIC50 | 8.02 ± 0.08 | - | BD2 | AlphaScreen\n4 | - | pIC50 | 8.54 | - | BD1 | AlphaScreen\n4 | - | pIC50 | 8.54 | - | BD2 | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "40 | 40 | IC50 | nanomolar | nM | BD1 | unspecified\n44 | 44 | IC50 | comparable | - | BD1 | unspecified\n4 | 4 | IC50 | 0.8 | nM | BD2 | unspecified\n4 | 4 | IC50 | 1.4 | nM | BD3 | unspecified\n4 | 4 | IC50 | 1.1 | nM | BD4 | unspecified"
+ }
+]

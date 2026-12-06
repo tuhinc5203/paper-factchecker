@@ -1,0 +1,22 @@
+[
+ {
+  "location": "Table 3",
+  "reply": "3 | - | pIC50 | 5.32 | - | BD1 | unspecified\n(S)-(+)-8 | - | pIC50 | 6.42 | - | BD1 | unspecified\n9 | - | pIC50 | 6.43 | - | BD1 | unspecified"
+ },
+ {
+  "location": "Table 4",
+  "reply": "MV4;11 | 8 | IC50 | 0.794 | μM | unspecified | unspecified\nMV4;11 | 9 | IC50 | 0.616 | μM | unspecified | unspecified\nMV4;11 | 15 | IC50 | 2.9 | μM | unspecified | unspecified\nMV4;11 | (+)-JQ1 | IC50 | 0.242 | μM | unspecified | unspecified\nA549 | 8 | IC50 | >10 | μM | unspecified | unspecified\nA549 | 9 | IC50 | >10 | μM | unspecified | unspecified\nH1975 | 8 | IC50 | >10 | μM | unspecified | unspecified\nH1975 | 9 | IC50 | >10 | μM | unspecified | unspecified\nU2OS | 8 | IC50 | >100 | μM | unspecified | unspecified\nU2OS | 9 | IC50 | >100 | μM | unspecified | unspecified\nHeLa | 8 | IC50 | >100 | μM | unspecified | unspecified\nHeLa | 9 | IC50 | >100 | μM | unspecified | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "3 | - | IC50 | 4.8 | μM | BD1 | AlphaScreen\n12 | - | IC50 | 640 | nM | BD1 | AlphaScreen\n13 | - | IC50 | 0.21 | μM | BD1 | AlphaScreen\n14 | - | IC50 | 0.18 | μM | BD1 | AlphaScreen\n15 | - | IC50 | 0.32 | μM | BD1 | AlphaScreen\n16 | - | IC50 | 0.28 | μM | BD1 | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "8 | - | IC50 | 370–390 | nM | BD1 | AlphaScreen\n9 | - | IC50 | 370–390 | nM | BD1 | AlphaScreen\n17 | - | IC50 | 544 | nM | BD1 | AlphaScreen\n21 | - | IC50 | >1 | μM | BD1 | AlphaScreen\n22 | - | IC50 | >1 | μM | BD1 | AlphaScreen\n23 | - | IC50 | >1 | μM | BD1 | AlphaScreen\n8 | - | KD | 0.36 (0.30–0.41) | μM | BD1 | AlphaScreen\n8 | - | KD | 0.39 (0.37–0.40) | μM | BD1 | AlphaScreen\n8 | - | IC50 | 794 | nM | BD1 | MTS\n9 | - | IC50 | 616 | nM | BD1 | MTS\n8 | - | IC50 | 794 | nM | BD1 | MTS\n9 | - | IC50 | 616 | nM | BD1 | MTS\n8 | - | IC50 | 794 | nM | BD1 | MTS\n9 | - | IC50 | 616 | nM | BD1 | MTS\n8 | - | IC50 | 794 | nM | BD1 | MTS\n9 | - | IC50 | 616 | nM | BD1 | MTS\n8 | - | IC50 | 794 | nM | BD1 | MTS\n9 | - | IC50 | 616 | nM | BD1 | MTS"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

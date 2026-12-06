@@ -1,0 +1,10 @@
+[
+ {
+  "location": "Table 1",
+  "reply": "JQ1-CO2H | - | IC50 | >50 | μM | BD1 | nanoBRET\nJQ1-CO2H | - | IC50 | >50 | μM | BD2 | nanoBRET\nJQ1-NHS ester (3) | - | IC50 | >50 | μM | BD1 | nanoBRET\nJQ1-NHS ester (3) | - | IC50 | >50 | μM | BD2 | nanoBRET\ntDHU-CO2H | - | IC50 | >50 | μM | BD1 | nanoBRET\ntDHU-CO2H | - | IC50 | 1.94 | μM | BD2 | nanoBRET\ntDHU-NHS ester (5) | - | IC50 | 22.16 | μM | BD1 | nanoBRET\ntDHU-NHS ester (5) | - | IC50 | 6.04 | μM | BD2 | nanoBRET\nO-Pom-CO2H | - | IC50 | >50 | μM | BD1 | nanoBRET\nO-Pom-CO2H | - | IC50 | 0.83 | μM | BD2 | nanoBRET\nO-Pom-NHS (4) | - | IC50 | 7.42 | μM | BD1 | nanoBRET\nO-Pom-NHS (4) | - | IC50 | 1.05 | μM | BD2 | nanoBRET\nN-hydroxysuccinimide | - | IC50 | >50 | μM | BD1 | nanoBRET\nN-hydroxysuccinimide | - | IC50 | >50 | μM | BD2 | nanoBRET\ndBET1 | - | IC50 | 2.2 | μM | BD1 | nanoBRET\ndBET1 | - | IC50 | 0.09 | μM | BD2 | nanoBRET\ndBET1 (D2B synthesis) | - | IC50 | 0.93 | μM | BD1 | nanoBRET\ndBET1 (D2B synthesis) | - | IC50 | 0.056 | μM | BD2 | nanoBRET"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

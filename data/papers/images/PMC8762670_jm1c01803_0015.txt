@@ -1,0 +1,10 @@
+Entry & ref. | Institution(s) | Biological Target, by Type/Class | Fragment Screen Method(s) | Fragment | Lead | Activity Fold Change | Comments
+---|---|---|---|---|---|---|---
+| | | | | MW; cLogP | MW; cLogP | | 
+| | | | | Affinity/Potency (µM); LE LLE; LLE_AT | Affinity/Potency (µM); LE LLE; LLE_AT | | 
+| | | | | PDB Code | PDB Code | | 
+| | | Other | | | | | 
+21 32 | Shanghai Institute of Materia Medica; Chinese Academy of Sciences; Shanghai Synchrotron Radiation Facility | FABP4 | Biochemical Assay | [structure] | [structure] | 1400 | Fragment adopted three different binding modes; merging two led to improved affinity. Lead showed anti-inflammatory activity in a mouse model.
+| | | | | MW 213; ClogP 4.3 | MW 366; ClogP 6.9 | | 
+| | | | | IC50 51; LE 0.37 LLE -0.0; LLE_AT 0.11 | IC50 0.037; LE 0.39 LLE 0.6; LLE_AT 0.14 | | 
+| | | | | 6LJW, 6LJX | 6LJV | |

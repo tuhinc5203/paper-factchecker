@@ -1,0 +1,54 @@
+[
+ {
+  "location": "Table 1",
+  "reply": "BRD9-BD | - | Kd | 15 ± 3 | nM | tandem | ITC\nVCB | - | Kd | 33 ± 2 | nM | tandem | ITC\nBRD9-BD:5 | - | Kd | 73 ± 2 | nM | tandem | ITC"
+ },
+ {
+  "location": "Table 4",
+  "reply": "5 | - | Kd | 33 ± 2 | nM | tandem | ITC\n5 | - | Kd | 73 ± 2 | nM | tandem | ITC\n5 | - | Kd | 24 ± 6 | nM | tandem | FP\n5 | - | Kd | 98 ± 2 | nM | tandem | FP\n26 | - | Kd | 87 ± 5 | nM | tandem | ITC\n26 | - | Kd | 83 ± 2 | nM | tandem | ITC\n26 | - | Kd | 70 ± 14 | nM | tandem | FP\n26 | - | Kd | 60 ± 5 | nM | tandem | FP\nVZ185 | - | Kd | 26 ± 9 | nM | tandem | ITC\nVZ185 | - | Kd | 27 ± 3 | nM | tandem | ITC\nVZ185 | - | Kd | 35 ± 5 | nM | tandem | FP\nVZ185 | - | Kd | 35 ± 6 | nM | tandem | FP"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "26 | - | Kd | 87 ± 5 | nM | BD1 | ITC\n26 | - | Kd | 33 ± 2 | nM | BD2 | ITC\n26 | - | Kd | 73 | nM | tandem | ITC\n5 | - | Kd | 33 ± 2 | nM | BD2 | ITC\n5 | - | Kd | 15 ± 3 | nM | BD1 | ITC\n26 | - | Kd | 87 ± 5 | nM | BD1 | ITC\n26 | - | Kd | 33 ± 2 | nM | BD2 | ITC\n26 | - | Kd | 73 | nM | tandem | ITC\n26 | - | DC50 | 560 | nM | BD9 | other\n5 | - | Kd | 33 ± 2 | nM | BD2 | ITC\n5 | - | Kd | 15 ± 3 | nM | BD1 | ITC\n5 | - | Kd | 73 | nM | tandem | ITC\n26 | - | Kd | 87 ± 5 | nM | BD1 | ITC\n26 | - | Kd | 33 ± 2 | nM | BD2 | ITC\n26 | - | Kd | 73 | nM | tandem | ITC"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "VZ185 | VZ185 | Kd | 26 ± 9 nM | nM | tandem | ITC\nVZ185 | VZ185 | Kd | 5.1 ± 0.6 nM | nM | BD9 | FP\nVZ185 | VZ185 | DC50 | 4 nM | - | BD9 | other\nVZ185 | VZ185 | DC50 | 34 nM | - | BD7 | other\nVZ185 | VZ185 | DC50 | 2-8 nM | - | BD9 | other"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

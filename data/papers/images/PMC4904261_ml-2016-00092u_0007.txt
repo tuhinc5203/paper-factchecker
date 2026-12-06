@@ -1,0 +1,6 @@
+R1 | # | BRPF1 pIC50 | LE | Chrom logDpH7.4 | Solubility^b | BRD4 BD1 pIC50
+[structure] | 1 | 7.1 | 0.34 | 6.0 | 8 | < 4.3^a
+[structure] | 2 | 7.3 | 0.38 | 4.6 | 115 | 5.0
+Me | 3 | 5.8 | 0.33 | 3.9 | 110 | <4.3
+[structure] | 4 | 6.9 | 0.38 | 4.1 | 11 | 5.0^a
+[structure] | 5 | 7.5 | 0.38 | 5.0 | 9 | < 4.3^a

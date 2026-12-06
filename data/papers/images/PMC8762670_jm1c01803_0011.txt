@@ -1,0 +1,34 @@
+Entry & ref. | Institution(s) | Biological Target, by Type/Class | Fragment Screen Method(s) | Fragment | Lead | Activity Fold Change | Comments
+---|---|---|---|---|---|---|---
+ |  |  |  | MW; cLogP | MW; cLogP |  | 
+ |  |  |  |  | Affinity/Potency (μM); LE | Affinity/Potency (μM); LE |  | 
+ |  |  |  |  | LLE; LLE_AT | LLE; LLE_AT |  | 
+ |  |  |  |  | PDB Code | PDB Code |  | 
+ |  |  | Kinase |  |  |  |  | 
+413 | Takeda | ALK | Biochemical Assay | [structure] | [structure] | 12000 | Fragment growth inspired by ALK/crizotinib co-structure.
+ |  |  |  |  |  |  | 
+ |  |  |  |  | MW 159; ClogP 1.3 | MW 423; ClogP 4.6 |  | 
+ |  |  |  |  | IC50 220; LE 0.42 | IC50 0.018; LE 0.35 |  | 
+ |  |  |  |  | LLE 2.4; LLE_AT 0.38 | LLE 3.1; LLE_AT 0.25 |  | 
+ |  |  |  |  | 7JYT | 7JY4 |  | 
+ |  |  |  |  |  |  |  | 
+514 | Leo Pharma, GVKBiosciences | JAK1 | SPR | [structure] | [structure] | 16000 | Lead has 36-fold selectivity over JAK2, potency below 100nM in STAT6 assay.
+ |  |  |  |  |  |  |  | 
+ |  |  |  |  | MW 199; ClogP 0.1 | MW 282; ClogP 1.7 |  | 
+ |  |  |  |  | IC50 16; LE 0.47 | IC50 0.0010; LE 0.58 |  | 
+ |  |  |  |  | LLE 4.7; LLE_AT 0.57 | LLE 7.3; LLE_AT 0.58 |  | 
+ |  |  |  |  | 6TPDe | 6TPEd |  | 
+ |  |  |  |  |  |  |  | 
+615 | A*STAR | MNK1 and MNK2 | Biochemical Assay | [structure] | [structure] | 860 | Data shown for MNK2; similar values for MNK1. Despite absence of fragment crystal structures, modelling led to potent compounds in about 8 months.
+ |  |  |  |  |  |  |  | 
+ |  |  |  |  | MW 185; ClogP 1.5 | MW 350; ClogP 2.2 |  | 
+ |  |  |  |  | IC50 12; LE 0.48 | IC50 0.014; LE 0.41 |  | 
+ |  |  |  |  | LLE 3.4; LLE_AT 0.44 | LLE 5.7; LLE_AT 0.41 |  | 
+ |  |  |  |  | N/A | 6JLRd |  | 
+ |  |  | Protease |  |  |  |  | 
+716 | Grunenthal GmbH | Cathepsin S | NMR (Protein Observed) | [structure] | [structure] | 1.1 x 10^6 | Merging of fragments binding to S2 pocket with previously reported reversible covalent (nitrite) inhibitor.17
+ |  |  |  |  |  |  |  | 
+ |  |  |  |  | MW 282; ClogP -0.7 | MW 477; ClogP 1.3 |  | 
+ |  |  |  |  | Kd 96; LE 0.29 | Ki 0.000090; LE 0.42 |  | 
+ |  |  |  |  | LLE 4.7; LLE_AT 0.45 | LLE 8.7; LLE_AT 0.47 |  | 
+ |  |  |  |  | 6YYO | 6YYRd |  |

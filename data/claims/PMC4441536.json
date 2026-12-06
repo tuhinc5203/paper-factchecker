@@ -1,0 +1,10 @@
+[
+ {
+  "location": "Text",
+  "reply": "1 | - | IC50 | 51 | μM | BD1 | AlphaScreen\n1 | - | IC50 | 26 | μM | BD2 | AlphaScreen\n2 | - | IC50 | 0.6 | μM | BD1 | AlphaScreen\n2 | - | IC50 | 1.07 | μM | BD2 | AlphaScreen\n5 | - | IC50 | - | - | BD1 | AlphaScreen\n5 | - | IC50 | - | - | BD2 | AlphaScreen\n7 | - | IC50 | 0.6 | μM | BD1 | AlphaScreen\n7 | - | IC50 | 1.07 | μM | BD2 | AlphaScreen\n13 | 13 | IC50 | 130 | nM | BD1 | AlphaScreen\n13 | 13 | IC50 | 180 | nM | BD2 | AlphaScreen\n13 | 13 | Kd | 109 | nM | BD1 | AlphaScreen\n13 | 13 | Kd | 170 | nM | BD2 | AlphaScreen\n13 | 13 | Kd | 1.55 | μM | CECR2 | ITC"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

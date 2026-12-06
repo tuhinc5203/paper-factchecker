@@ -1,0 +1,8 @@
+R | # | BRPF1 pIC50 | BRD4 BD1 pIC50 | Solb | R | # | BRPF1 pIC50 | BRD4 BD1 pIC50 | Solb
+H | 13 | 5.8 | 4.4a | 114 | [structure] | 19 | 7.2 | 5.0 | 126
+[structure] | 14 | 6.0 | <4.3 | 123 | [structure] | 20 | 5.9 | <4.3 | 154
+[structure] | 15 | 5.9 | <4.3 | 145 | [structure] | 21 | 6.1 | <4.3 | 157
+[structure] | 16 | 6.1 | <4.3 | 135 | [structure] | 22 | 6.9 | 4.6 | 82
+[structure] | 17 | 5.8 | <4.3 | 141 | [structure] | 23 | 7.5 | 5.1 | 130
+[structure] | 18 | 6.3 | <4.3 | 164 | [structure] | 24 | 7.0 | 4.4a | 167
+[structure] | 5 | 7.5 | <4.3 | 9 | [structure] | 25 | 5.7 | <4.3 | 167

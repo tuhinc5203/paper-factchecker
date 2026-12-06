@@ -1,0 +1,18 @@
+[
+ {
+  "location": "Table 1",
+  "reply": "5 | - | SMARCA4 IC50 | 11.0 ± 2.6 | μM | unspecified | AlphaScreen\n6 | - | SMARCA4 IC50 | ND | - | unspecified | AlphaScreen\n7 | - | SMARCA4 IC50 | ND | - | unspecified | AlphaScreen\n8 | - | SMARCA4 IC50 | ND | - | unspecified | AlphaScreen\n9 | - | SMARCA4 IC50 | 9.6 ± 1.4 | μM | unspecified | AlphaScreen\n10 | - | SMARCA4 IC50 | 6.2 ± 1.1 | μM | unspecified | AlphaScreen\n11 | - | SMARCA4 IC50 | ND | - | unspecified | AlphaScreen\n12 | - | SMARCA4 IC50 | 7.3 ± 2.6 | μM | unspecified | AlphaScreen\n13 | - | SMARCA4 IC50 | 6.9 ± 1.5 | μM | unspecified | AlphaScreen\n14 | - | SMARCA4 IC50 | ND | - | unspecified | AlphaScreen\n15 | - | SMARCA4 IC50 | 22.0 ± 3.6 | μM | unspecified | AlphaScreen"
+ },
+ {
+  "location": "Table 4",
+  "reply": "18 | - | Kd | 137 (157–122) | nM | BD1 | ITC\n24 | - | Kd | 127 (143–114) | nM | BD1 | ITC\n26 | - | Kd | 124 (135–114) | nM | BD1 | ITC\n27 | - | Kd | 142 (157–129) | nM | BD1 | ITC\n28 | - | Kd | 170 (189–154) | nM | BD1 | ITC"
+ },
+ {
+  "location": "Text",
+  "reply": "18 | - | KD | 137 | nM | PB1(5) | ITC\n9 | - | KD | 2.3 | μM | PB1(5) | ITC\n10 | - | KD | 1.2 | μM | PB1(5) | ITC\n18 | - | KD | 137 | nM | PB1(5) | ITC\n26 | - | KD | 262 | nM | SMARCA2B | ITC\n26 | - | KD | 417 | nM | SMARCA4 | ITC\n26 | - | KD | 262 | nM | SMARCA2B | ITC\n26 | - | KD | 417 | nM | SMARCA4 | ITC\n18 | - | KD | 137 | nM | PB1(5) | ITC\n24 | - | KD | 262 | nM | SMARCA2B | ITC\n24 | - | KD | 417 | nM | SMARCA4 | ITC\n26 | - | KD | 262 | nM | SMARCA2B | ITC\n26 | - | KD | 417 | nM | SMARCA4 | ITC\n27 | - | KD | 262 | nM | SMARCA2B | ITC\n27 | - | KD | 417 | nM | SMARCA4 | ITC"
+ },
+ {
+  "location": "Text",
+  "reply": "28 | - | KD | 170 nM | nM | BD2 | ITC\n28 | - | KD | 2.03 μM | μM | BD1 | ITC"
+ }
+]

@@ -1,0 +1,10 @@
+torch>=2.4
+torchvision>=0.19
+pillow>=10.0
+transformers>=4.51
+pydantic>=2.7
+requests>=2.31
+pandas>=2.2
+scikit-learn>=1.5
+streamlit>=1.38
+matplotlib>=3.9

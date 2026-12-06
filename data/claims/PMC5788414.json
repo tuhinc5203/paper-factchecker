@@ -1,0 +1,46 @@
+[
+ {
+  "location": "Table 1",
+  "reply": "1 | - | IC50 | 36.1±5.1/13.2±4.5 | nM | BD1 | unspecified\n1 | - | IC50 | 53.3±8.6/12.5±2.7 | nM | BD2 | unspecified\n1 | - | IC50 | 39.1±6.5/6.6±1.2 | nM | BD1 | unspecified\n1 | - | IC50 | 56.7±10.5/8.9±1.6 | nM | BD2 | unspecified\n1 | - | IC50 | 46.7±4.4/14.9±2.6 | nM | BD1 | unspecified\n1 | - | IC50 | 42.2±9.1/12.0±3.5 | nM | BD2 | unspecified\n2 | - | IC50 | 33.3±1.6/16.6±1.0 | nM | BD1 | unspecified\n2 | - | IC50 | 24.8±1.0/5.4±0.2 | nM | BD2 | unspecified\n2 | - | IC50 | 38.5±0.8/10.7±1.0 | nM | BD1 | unspecified\n2 | - | IC50 | 21.0±2.7/4.0±0.6 | nM | BD2 | unspecified\n2 | - | IC50 | 25.5±1.0/10.9±0.6 | nM | BD1 | unspecified\n2 | - | IC50 | 16.6±1.1/6.0±0.3 | nM | BD2 | unspecified\n8 | - | IC50 | 3.1±0.7/0.9±0.2 | nM | BD1 | unspecified\n8 | - | IC50 | 3.9±0.5/0.27±0.09 | nM | BD2 | unspecified\n8 | - | IC50 | 6.6±0.2/0.18±0.01 | nM | BD1 | unspecified\n8 | - | IC50 | 1.9±0.4/0.21±0.03 | nM | BD2 | unspecified\n8 | - | IC50 | 7.0±0.6/0.5±0.2 | nM | BD1 | unspecified\n8 | - | IC50 | 7.0±0.1/1.0±0.1 | nM | BD2 | unspecified\n28 | H | IC50 | 218±6/101±5 | nM | BD1 | unspecified\n28 | H | IC50 | 224±6/57.3±3.4 | nM | BD2 | unspecified\n28 | H | IC50 | 294±37/82.1±7.4 | nM | BD1 | unspecified\n28 | H | IC50 | 189±21/42.4±4.6 | nM | BD2 | unspecified\n28 | H | IC50 | 484±58/152±11 | nM | BD1 | unspecified\n28 | H | IC50 | 630±88/205±28 | nM | BD2 | unspecified"
+ },
+ {
+  "location": "Table 2",
+  "reply": "4 | - | IC50 | 78.8 ± 11.7 | nM | unspecified | unspecified\n6 | - | IC50 | 3.3 ± 0.7 | nM | unspecified | unspecified\n8 | - | IC50 | 24.1 ± 5.3 | nM | unspecified | unspecified\n9 | - | IC50 | 4.3 ± 3.1 | nM | unspecified | unspecified\n10 | - | IC50 | 2.5 ± 1.0 | nM | unspecified | unspecified\n11 | - | IC50 | 0.48 ± 0.03 | nM | unspecified | unspecified\n12 | - | IC50 | 0.20 ± 0.02 | nM | unspecified | unspecified\n13 | - | IC50 | 0.63 ± 0.13 | nM | unspecified | unspecified\n14 | - | IC50 | 0.14 ± 0.06 | nM | unspecified | unspecified\n15 | - | IC50 | 0.45 ± 0.21 | nM | unspecified | unspecified\n16 | - | IC50 | 2.4 ± 1.0 | nM | unspecified | unspecified\n17 | - | IC50 | 4.8 ± 2.6 | nM | unspecified | unspecified"
+ },
+ {
+  "location": "Table 3",
+  "reply": "14 | - | IC50 | 0.14 ± 0.06 | nM | unspecified | cell growth inhibition\n18 | - | IC50 | 0.17 ± 0.07 | nM | unspecified | cell growth inhibition\n19 | - | IC50 | 0.42 ± 0.25 | nM | unspecified | cell growth inhibition\n20 | - | IC50 | 0.14 ± 0.04 | nM | unspecified | cell growth inhibition\n21 | - | IC50 | 0.037 ± 0.023 | nM | unspecified | cell growth inhibition\n22 | - | IC50 | 0.90 ± 0.15 | nM | unspecified | cell growth inhibition\n23 | - | IC50 | 0.051 ± 0.018 | nM | unspecified | cell growth inhibition\n24 | - | IC50 | 0.98 ± 0.14 | nM | unspecified | cell growth inhibition\n25 | - | IC50 | 9.6 ± 2.2 | nM | unspecified | cell growth inhibition"
+ },
+ {
+  "location": "Table 4",
+  "reply": "23 | - | IC50 | 0.051 ± 0.018 | nM | unspecified | unspecified\n26 | - | IC50 | 35.1 ± 12.7 | nM | unspecified | unspecified\n26 | - | IC50 | 83.4 ± 5.1 | nM | unspecified | unspecified\n27 | - | IC50 | >1000 | nM | unspecified | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "23 | BETd-260 | IC50 | 51 | pM | BD1 | unspecified\n23 | BETd-260 | IC50 | 51 | pM | BD2 | unspecified\n23 | BETd-260 | IC50 | 51 | pM | BD1 | unspecified\n23 | BETd-260 | IC50 | 51 | pM | BD2 | unspecified\n8 | HJB97 | Ki | < 1 | nM | BD1 | FP\n8 | HJB97 | Ki | < 1 | nM | BD2 | FP\n8 | HJB97 | Ki | < 1 | nM | BD3 | FP\n8 | HJB97 | Ki | < 1 | nM | BD4 | FP\n9 | - | IC50 | 4.3 | nM | BD1 | unspecified\n9 | - | IC50 | 4.3 | nM | BD2 | unspecified\n9 | - | IC50 | 4.3 | nM | BD1 | unspecified\n9 | - | IC50 | 4.3 | nM | BD2 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "12 | - | IC50 | 0.20 | nM | BD1 | unspecified\n12 | - | IC50 | 0.20 | nM | BD2 | unspecified\n13 | - | IC50 | 0.07 | nM | BD1 | unspecified\n13 | - | IC50 | 0.07 | nM | BD2 | unspecified\n14 | - | IC50 | 0.14 | nM | BD1 | unspecified\n14 | - | IC50 | 0.14 | nM | BD2 | unspecified\n15 | - | IC50 | 0.05 | nM | BD1 | unspecified\n15 | - | IC50 | 0.05 | nM | BD2 | unspecified\n16 | - | IC50 | 0.01 | nM | BD1 | unspecified\n16 | - | IC50 | 0.01 | nM | BD2 | unspecified\n17 | - | IC50 | 0.005 | nM | BD1 | unspecified\n17 | - | IC50 | 0.005 | nM | BD2 | unspecified\n18 | - | IC50 | 0.17 | nM | BD1 | unspecified\n18 | - | IC50 | 0.17 | nM | BD2 | unspecified\n19 | - | IC50 | 0.42 | nM | BD1 | unspecified\n19 | - | IC50 | 0.42 | nM | BD2 | unspecified\n20 | - | IC50 | 0.14 | nM | BD1 | unspecified\n20 | - | IC50 | 0.14 | nM | BD2 | unspecified\n9 | - | IC50 | 0.48 | nM | BD1 | unspecified\n9 | - | IC50 | 0.48 | nM | BD2 | unspecified\n10 | - | IC50 | 0.48 | nM | BD1 | unspecified\n10 | - | IC50 | 0.48 | nM | BD2 | unspecified\n11 | - | IC50 | 0.48 | nM | BD1 | unspecified\n11 | - | IC50 | 0.48 | nM | BD2 | unspecified\n4 | - | IC50 | 18.2 | nM | BD1 | unspecified\n4 | - | IC50 | 18.2 | nM | BD2 | unspecified\n6 | - | IC50 | 657 | nM | BD1 | unspecified\n6 | - | IC50 | 657 | nM | BD2 | unspecified\n12 | - | IC50 | 1.2 | nM | BD1 | unspecified\n12 | - | IC50 | 1.2 | nM | BD2 | unspecified\n14 | - | IC50 | 2.1 | nM | BD1 | unspecified\n14 | - | IC50 | 2.1 | nM | BD2 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "21 | 21 | IC50 | 0.037 | nM | unspecified | other  \n22 | 22 | IC50 | 0.9 | nM | unspecified | other  \n23 | 23 | IC50 | 0.051 | nM | unspecified | other  \n24 | 24 | IC50 | 0.98 | nM | unspecified | other  \n25 | 25 | IC50 | 9.6 | nM | unspecified | other  \n26 | 26 | IC50 | 35.1 | nM | unspecified | other  \n27 | 27 | IC50 | >1000 | nM | unspecified | other"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

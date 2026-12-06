@@ -1,0 +1,4 @@
+pmcid,molecule_chembl_id,activity_id,chembl_value_nM,comment,claims,claim_values_nM,statuses,flagged
+PMC5464988,CHEMBL3770724,18201147,300000.0,Outside typical range,0,,,False
+PMC4770307,CHEMBL3770724,16493452,300000.0,Outside typical range,0,,,False
+PMC5644722,CHEMBL4079322,18506400,120000.0,Outside typical range,0,,,False

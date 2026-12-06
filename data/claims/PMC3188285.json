@@ -1,0 +1,14 @@
+[
+ {
+  "location": "Text",
+  "reply": "4d | 4d | IC50 | <5 | μM | BD1 | unspecified\n4d | 4d | IC50 | <5 | μM | BD2 | unspecified\nJQ1 | JQ1 | IC50 | 0.077 | μM | BD1 | unspecified\nJQ1 | JQ1 | IC50 | 0.033 | μM | BD2 | unspecified\nI-BET | I-BET | KD | 19 | μM | unspecified | unspecified\nBenzimidazole-derived BRD2(1) ligand | - | KD | 28 | μM | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "1 | - | IC50 | 3 | mM | BD1 | AlphaScreen\n3a | - | IC50 | 50 | μM | BD1 | AlphaScreen\n3a | - | IC50 | 50 | μM | BD2 | AlphaScreen\n3a | - | IC50 | 50 | μM | BD1 | AlphaScreen\n3a | - | IC50 | 50 | μM | BD2 | AlphaScreen\n4a | - | IC50 | 50 | μM | BD1 | AlphaScreen\n4a | - | IC50 | 50 | μM | BD2 | AlphaScreen\n4b | - | IC50 | 3 | μM | BD1 | AlphaScreen\n4b | - | IC50 | 3 | μM | BD2 | AlphaScreen\n4b | - | IC50 | 10 | μM | CREBBP | AlphaScreen\n4c | - | IC50 | 50 | μM | BD1 | AlphaScreen\n4c | - | IC50 | 50 | μM | BD2 | AlphaScreen\n4d | - | IC50 | 3 | μM | BD1 | AlphaScreen\n4d | - | IC50 | 3 | μM | BD2 | AlphaScreen\n4d | - | IC50 | 10 | μM | CREBBP | AlphaScreen\n1 | - | IC50 | 7 | μM | BD1 | AlphaScreen\n1 | - | IC50 | 7 | μM | BD2 | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "location": "Table 4",
+  "reply": "Compound 5 | - | IC50 | 3150 | nM | BD2 | TR-FRET\natropisomer 1 | - | IC50 | 5860 | nM | BD2 | TR-FRET\natropisomer 2 | - | IC50 | 5490 | nM | BD2 | TR-FRET\natropisomer 1 | - | IC50 | 67 | nM | BD2 | TR-FRET\natropisomer 2 | - | IC50 | 62 | nM | BD2 | TR-FRET\natropisomer 1 | - | IC50 | 74 | nM | BD2 | TR-FRET\natropisomer 2 | - | IC50 | 8 | nM | BD2 | TR-FRET\natropisomer 1 | - | IC50 | 17 | nM | BD2 | TR-FRET\natropisomer 2 | - | IC50 | 11 | nM | BD2 | TR-FRET\natropisomer 1 | - | IC50 | >20000 | nM | BD2 | TR-FRET\natropisomer 2 | - | IC50 | >20000 | nM | BD2 | TR-FRET\natropisomer 1 | - | IC50 | 45 | nM | BD2 | ITC\natropisomer 2 | - | KD | 36 | nM | BD2 | ITC\natropisomer 1 | - | KD | 37 | nM | BD2 | ITC\natropisomer 1 | - | IC50 | 575 | nM | unspecified | cellular\natropisomer 2 | - | IC50 | 354 | nM | unspecified | cellular\natropisomer 1 | - | IC50 | 565 | nM | unspecified | cellular\natropisomer 1 | - | percent inhibition | 82 | - | unspecified | cellular\natropisomer 2 | - | percent inhibition | 84 | - | unspecified | cellular\natropisomer 1 | - | percent inhibition | 64 | - | unspecified | cellular\natropisomer 2 | - | percent inhibition | 63 | - | unspecified | cellular"
+ },
+ {
+  "location": "Table 5",
+  "reply": "Compound 5 | - | IC50 | 67/97 | nM | BD1/BD2 | TR-FRET\nCompound 5 | - | IC50 | 8 | nM | BD2 | TR-FRET\nCompound 5 | - | IC50 | 106 | nM | BD2 | TR-FRET\nCompound 5 | - | IC50 | 3150/2280 | nM | BD1/BD2 | TR-FRET\nCompound 5 | - | IC50 | 5550/2450 | nM | BD1/BD2 | TR-FRET\nCompound 5 | - | IC50 | >15650/>20000 | nM | BD1/BD2 | TR-FRET\nCompound 5 | - | IC50 | 1710 | nM | BD1/BD2 | AlphaScreen\nCompound 5 | - | Kd | 45 | nM | BD2 | ITC\nCompound 5 | - | Kd | 17 | nM | BD2 | ITC\nCompound 5 | - | IC50 | 575 | nM | BD2 | NanoBRET\nCompound 5 | - | IC50 | 970 | nM | BD2 | NanoBRET"
+ },
+ {
+  "location": "Table 6",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "BAY-299 | BAY-299 | IC50 | 67 | nM | BD1 | TR-FRET\nBAY-299 | BAY-299 | IC50 | 8 | nM | BD2 | TR-FRET\nBAY-299 | BAY-299 | IC50 | 106 | nM | BD2 | TR-FRET\n6 | - | IC50 | 470 | nM | BD1 | NanoBRET\n8 | - | IC50 | 1500 | nM | BD1 | NanoBRET\n12 | - | IC50 | 63 | nM | BD1 | TR-FRET\n13 | - | IC50 | 63 | nM | BD1 | TR-FRET\n12 | - | IC50 | 63 | nM | BD2 | TR-FRET\n13 | - | IC50 | 63 | nM | BD2 | TR-FRET"
+ },
+ {
+  "location": "Text",
+  "reply": "5 | 5 | IC50 | 67 nM | nM | BD2 | TR-FRET\n5 | 5 | IC50 | 97 nM | nM | BD2 | AlphaScreen\n5 | 5 | KD | 45 nM | nM | BD2 | ITC\n5 | 5 | KD | 17 nM | nM | BD2 | ITC\n5 | 5 | KD | 1390 nM | nM | BD2 | ITC\n5 | 5 | IC50 | 1710 nM | nM | BD2 | BROMOscan\n5 | 5 | IC50 | 10 μM | μM | unspecified | LeadProfilingScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "5 | - | IC50 | 575 | nM | BD1 | NanoBRET\n5 | - | IC50 | 825 | nM | BD2 | NanoBRET\n5 | - | IC50 | 970 | nM | BD2 | NanoBRET\n5 | - | IC50 | 1400 | nM | BD2 | NanoBRET\n31 | - | IC50 | - | - | BD1 | AlphaScreen\n31 | - | IC50 | - | - | BD2 | AlphaScreen\n31 | - | IC50 | - | - | BD2 | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

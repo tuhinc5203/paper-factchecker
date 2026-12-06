@@ -1,0 +1,38 @@
+[
+ {
+  "location": "Text",
+  "reply": "LP99 | LP99 | KD | 99 nM | BD1 | unspecified\nLP99 | LP99 | KD | 909 nM | BD2 | unspecified\nI-BRD9 | I-BRD9 | KD | 1.9 nM | BD1 | unspecified\nI-BRD9 | I-BRD9 | KD | 380 nM | BD2 | unspecified\nI-BRD9 | I-BRD9 | IC50 | 158 nM | BD1 | NanoBRET\nI-BRD9 | I-BRD9 | KD | 1400 nM | tandem | unspecified\ncompound 28 | compound 28 | KD | 68 nM | BD1 | unspecified\ncompound 28 | compound 28 | KD | 368 nM | BD2 | unspecified\ncompound 28 | compound 28 | IC50 | 1 μM | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "3 | - | KD | 37.5 | μM | BD1 | SPR\n4 | - | KD | 9.1 | μM | BD1 | SPR\n3 | - | IC50 | 48.9 | μM | BD1 | other\n4 | - | IC50 | 9.4 | μM | BD1 | other\n3 | - | IC50 | 80.2 | μM | BD1 | other\n4 | - | IC50 | 3.7 | μM | BD1 | other"
+ },
+ {
+  "location": "Text",
+  "reply": "12 | 12 | IC50 | 9 nM | nM | BD1 | unspecified\n11 | 11 | IC50 | n.d. | - | BD1 | unspecified\n4 | 4 | IC50 | 9338 nM | nM | BD1 | unspecified\n7 | 7 | IC50 | 54 nM | nM | BD1 | unspecified\n5 | 5 | IC50 | n.d. | - | BD1 | unspecified\n6 | 6 | IC50 | n.d. | - | BD1 | unspecified\n10 | 10 | IC50 | n.d. | - | BD1 | unspecified\n9 | 9 | pIC50 | 6.2 | - | BD1 | AlphaScreen\n12 | 12 | IC50 | 9 nM | nM | BD1 | unspecified\n11 | 11 | IC50 | n.d. | - | BD1 | unspecified\n4 | 4 | IC50 | 9338 nM | nM | BD1 | unspecified\n7 | 7 | IC50 | 54 nM | nM | BD1 | unspecified\n5 | 5 | IC50 | n.d. | - | BD1 | unspecified\n6 | 6 | IC50 | n.d. | - | BD1 | unspecified\n10 | 10 | IC50 | n.d. | - | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "1 | 1 | Ki | 15.4 | nM | BD1 | ITC\n1 | 1 | Ki | 14.1 | nM | BD1 | ITC\n2 | 2 | Ki | 15.4 | nM | BD1 | ITC\n2 | 2 | Ki | 14.1 | nM | BD1 | ITC\n1 | 1 | IC50 | 100 | μM | BD1 | AlphaScreen\n2 | 2 | IC50 | 100 | μM | BD1 | AlphaScreen\n1 | 1 | IC50 | 1 | μM | BD1 | AlphaScreen\n2 | 2 | IC50 | 100 | μM | BD1 | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "location": "Text",
+  "reply": "7 | - | IC50 | 77 | nM | BD1 | unspecified\n7 | - | IC50 | 33 | nM | BD2 | unspecified\n(-)-JQ1 | JQ1 | IC50 | 0.077 | μM | BD1 | unspecified\n(-)-JQ1 | JQ1 | IC50 | 0.033 | μM | BD2 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "GW841819 | GW841819 | EC50 | 440 nM | - | - | -\n9 | - | IC50 | 501 nM | - | BD1 | -"
+ },
+ {
+  "location": "Text",
+  "reply": "13 | 13 | IC50 | 26 nM | nM | BD1 | AlphaScreen\n13 | - | IC50 | 140 nM | nM | unspecified | unspecified\n4 | 4 | IC50 | 18 nM | nM | BD2 | unspecified\n4 | - | IC50 | 120 nM | nM | BD1 | unspecified\n14 | 14 | IC50 | 17 nM | nM | BD1 | unspecified\n14 | - | IC50 | 32 nM | nM | unspecified | unspecified\n15 | 15 | IC50 | 15 nM | nM | BD1 | unspecified\n15 | - | IC50 | 13 nM | nM | unspecified | unspecified\n16 | 16 | IC50 | 1.3 nM | nM | BD1 | unspecified\n17 | 17 | IC50 | 0.43 nM | nM | BD1 | unspecified\n18 | 18 | IC50 | 640 nM | nM | BD1 | unspecified\n19 | 19 | IC50 | 34 nM | nM | BD1 | unspecified\n20 | 20 | IC50 | 30 nM | nM | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "21 | - | IC50 | 2 | nM | BD1 | unspecified\n22 | - | IC50 | 13 | nM | BD1 | unspecified\n23 | - | IC50 | 2 | nM | BD1 | unspecified\n24 | - | IC50 | 2 | nM | BD1 | unspecified\n25 | - | IC50 | 2 | nM | BD1 | unspecified\n26 | - | IC50 | 1 | μM | BD1 | unspecified\n27 | - | IC50 | <100 | nM | BD1 | unspecified\n28 | - | IC50 | <100 | nM | BD1 | unspecified\n29 | - | IC50 | <100 | nM | BD1 | unspecified\n3 | - | IC50 | 92-112 | nM | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "31 | - | IC50 | 4.8 | μM | BD1 | AlphaScreen\n31 | - | IC50 | 1.6 | μM | BD2 | AlphaScreen\n33 | - | IC50 | 4.8 | μM | BD1 | AlphaScreen\n33 | - | IC50 | 1.6 | μM | BD2 | AlphaScreen\n34 | - | IC50 | 370–390 | nM | BD1 | AlphaScreen\n35 | - | IC50 | 370–390 | nM | BD1 | AlphaScreen\n36 | - | IC50 | 500 | nM | BD1 | TR-FRET\n37 | - | IC50 | 724 | nM | BD1 | AlphaScreen\n38 | - | Kd | 550 | nM | BD1 | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "GW694481 | - | EC50 | 500 | nM | unspecified | unspecified  \nGW694481 | - | EC50 | 200 | nM | unspecified | unspecified  \n40 | - | IC50 | 750 | nM | BD1 | unspecified  \n41 | 41 | Ki | 3.2–25 | nM | BD1 | unspecified  \n41 | 41 | Ki | 3.2–25 | nM | BD2 | unspecified  \n42 | 42 | Ki | 3.2–25 | nM | BD1 | unspecified  \n42 | 42 | Ki | 3.2–25 | nM | BD2 | unspecified  \n43 | - | IC50 | 10–21 | nM | BD1 | unspecified  \n44 | - | IC50 | 10–21 | nM | BD1 | unspecified  \n45 | - | IC50 | 10–21 | nM | BD1 | unspecified  \n46 | 46 | IC50 | <5 | nM | BD1 | unspecified  \n47 | 47 | IC50 | <5 | nM | BD1 | unspecified  \n48 | 48 | IC50 | <5 | nM | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "49 | - | IC50 | 35 | nM | BD1 | TR-FRET\n50 | - | IC50 | 8 | nM | BD1 | TR-FRET\n51 | - | Kd | 3 | nM | BD1 | TR-FRET\n52 | - | Kd | 2.7 | nM | BD1 | TR-FRET\n53 | - | IC50 | 14 | nM | BD1 | unspecified\n54 | - | IC50 | 36 | nM | BD1 | unspecified\n55 | - | IC50 | 14 | nM | BD1 | unspecified\n56 | - | IC50 | 36 | nM | BD1 | unspecified\n57 | - | IC50 | 1 | nM | BD1 | unspecified\n57 | - | IC50 | 1 | nM | BD2 | unspecified\n58 | - | IC50 | 1 | nM | BD1 | unspecified\n58 | - | IC50 | 1 | nM | BD2 | unspecified\n59 | - | EC50 | 5.7 | nM | BD1 | unspecified\n60 | - | EC50 | 8.7 | nM | BD1 | unspecified\n61 | - | IC50 | 5 | nM | BD1 | unspecified\n62 | - | IC50 | 2 | nM | BD1 | unspecified\n63 | - | IC50 | 12 | nM | BD1 | unspecified\n64 | - | IC50 | 12 | nM | BD1 | unspecified\n65 | - | IC50 | 1 | nM | BD1 | unspecified\n66 | - | IC50 | 1 | nM | BD2 | unspecified\n67 | - | IC50 | 1 | nM | BD1 | unspecified\n67 | - | IC50 | 1 | nM | BD2 | unspecified\n68 | - | IC50 | 1 | nM | BD1 | unspecified\n68 | - | IC50 | 1 | nM | BD2 | unspecified\n69 | - | IC50 | 1 | nM | BD1 | unspecified\n70 | - | IC50 | 1 | nM | BD1 | unspecified\n69 | - | EC50 | 9.4 | nM | BD1 | unspecified\n70 | - | EC50 | 48 | nM | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "7a | - | IC50 | 8 | nM | BD1 | AlphaScreen\n7a | - | IC50 | 9 | nM | BD1 | AlphaScreen\n7a | - | IC50 | 1 | nM | BD1 | AlphaScreen\n74 | - | IC50 | <11 | nM | BD1 | AlphaScreen\n77 | - | IC50 | <11 | nM | BD1 | AlphaScreen\n79 | - | IC50 | 398 | nM | BD1 | AlphaScreen\n80 | - | IC50 | <11 | nM | BD1 | AlphaScreen\n81 | - | IC50 | <11 | nM | BD1 | AlphaScreen\n82 | - | IC50 | <11 | nM | BD1 | AlphaScreen\n84 | - | IC50 | 398 | nM | BD1 | AlphaScreen\n85 | I-BET726 | IC50 | 4.4–23 | nM | BD1 | AlphaScreen\n85 | I-BET726 | IC50 | 4.4–23 | nM | BD2 | AlphaScreen\n85 | I-BET726 | IC50 | 4.4–23 | nM | tandem | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "86 | - | IC50 | < 100 | nM | BD2 | AlphaScreen\n87 | - | IC50 | < 100 | nM | BD1 | AlphaScreen\n87 | - | IC50 | < 50 | nM | BD2 | AlphaScreen\n88 | - | IC50 | 20 | nM | BD1 | AlphaScreen\n88 | - | IC50 | 43 | nM | BD2 | AlphaScreen\n90 | - | IC50 | 220 | nM | BD1 | AlphaScreen\n90 | - | EC50 | 1.9 | μM | - | AlphaScreen\n91 | - | Kd | 137 | nM | BD1 | AlphaScreen\n92 | - | IC50 | 38 | nM | BD1 | AlphaScreen\n93 | - | EC50 | 160 | nM | - | AlphaScreen\n94 | - | KD | 237 | nM | BD1 | AlphaScreen\n95 | - | IC50 | 4.1 | μM | BD1 | AlphaScreen\n96 | - | IC50 | 4.1 | μM | BD1 | AlphaScreen\n97 | - | IC50 | 4.1 | μM | BD1 | AlphaScreen\n97 | - | IC50 | 4.1 | μM | BD1 | AlphaScreen\n98 | - | IC50 | 860 | nM | BD1 | AlphaScreen\n98 | - | IC50 | 180 | nM | BD1 | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "102 | MT1 | IC50 | 3.1 | nM | BD1 | AlphaScreen\n102 | MT1 | IC50 | - | - | tandem | AlphaScreen\n103 | - | IC50 | 5 | nM | full length | AlphaScreen\n103 | - | IC50 | 1.6 | μM | BD1 | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "BI2536 | BI2536 | IC50 | 25 | nM | BD1 | AlphaScreen\nTG-101209 | TG-101209 | IC50 | 130 | nM | BD2 | AlphaScreen\nCompound 1 | - | KD | 135 | nM | BD2 | ITC\nCompound 1 | - | KD | 1142 | nM | BD1 | ITC\nMS120 | MS120 | Ki | 11 | μM | BD1 | FP\nMS120 | MS120 | Ki | 20 | μM | BD2 | FP\nMS436 | MS436 | Ki | 30–50 | nM | BD1 | FP\nMS436 | MS436 | Ki | 0.1 | μM | BD3 | FP\nMS436 | MS436 | Ki | 0.14 | μM | BD3 | FP\nCompound 111 | Compound 111 | IC50 | 4.9 | μM | - | FP\nCompound 111 | Compound 111 | IC50 | 3.8 | μM | - | FP\nBAY1238097 | BAY1238097 | IC50 | 63 | nM | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "Compound 114 | - | IC50 | 5 | μM | BD1 | homogeneous time-resolved fluorescence assay\nCompound 80 | Compound 80 | IC50 | 12 | nM | tandem | unspecified\nCompound 80 | Compound 80 | IC50 | 14 | nM | BD3 | unspecified\nCompound 80 | Compound 80 | IC50 | 14 | nM | BD2 | unspecified\nCompound 60 | - | IC50 | - | - | tandem | unspecified\nCompound 61 | - | IC50 | - | - | tandem | unspecified"
+ }
+]

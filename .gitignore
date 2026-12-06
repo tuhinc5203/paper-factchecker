@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+
+# Downloaded data: re-fetched from public APIs on the first run
+data/cache/
+data/papers/*.xml
+data/papers/*.txt
+data/papers/index.csv
+data/papers/images/*.jpg
+data/papers/images/*.png
+data/papers/images/*.gif
+
+# Kept in the repo (small, and they save about an hour of local model time):
+#   data/claims/          the text model's replies, one JSON per paper
+#   data/injected/        its replies on the error-injected chunks
+#   data/papers/images/*.txt  the vision model's transcripts of image tables
+
+# Never commit secrets
+.env
+*.key
+
+# Run logs (contain local file paths)
+results/*_log.txt

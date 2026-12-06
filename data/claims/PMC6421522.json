@@ -1,0 +1,26 @@
+[
+ {
+  "location": "Table 3",
+  "reply": "NONE"
+ },
+ {
+  "location": "Table 4",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "BI-2536 | BI-2536 | IC50 | 390 | nM | BD1 | AlphaScreen\nBI-2536 | BI-2536 | IC50 | 190 | nM | BD2 | AlphaScreen\nBI-2536 | BI-2536 | Kd | 160 | nM | tandem | AlphaScreen\nBI-2536 | BI-2536 | IC50 | < 2.6 | nM | tandem | AlphaScreen\nBI-2536 | BI-2536 | Kd | 0.19 | nM | tandem | AlphaScreen\n16a | - | IC50 | 2.6 | nM | tandem | AlphaScreen\n16c | - | IC50 | 1.8 | μM | tandem | AlphaScreen\n16b | - | IC50 | 1.8 | μM | tandem | AlphaScreen\n16c | - | IC50 | 1.8 | μM | BD1 | Thermal shift\n16c | - | IC50 | 1.8 | μM | BD2 | Thermal shift\n23b | - | IC50 | 1.8 | μM | tandem | AlphaScreen\n23b | - | IC50 | 1.8 | μM | BD1 | AlphaScreen\n23b | - | IC50 | 1.8 | μM | BD2 | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "16k | 16k | IC50 | 17 | nM | BD1 | AlphaScreen\n16k | 16k | IC50 | 260 | nM | BD2 | NanoBRET\n16k | 16k | IC50 | 470 | nM | BD2 | NanoBRET\n16k | 16k | IC50 | 17 | nM | BD1 | AlphaScreen\n16k | 16k | IC50 | 260 | nM | BD2 | NanoBRET\n16k | 16k | IC50 | 470 | nM | BD2 | NanoBRET"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

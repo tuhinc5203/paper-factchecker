@@ -1,0 +1,26 @@
+[
+ {
+  "location": "Table 2",
+  "reply": "16 | - | IC50 | 3.89 | μM | BD1 | AlphaScreen\n17 | - | IC50 | >100 | μM | BD1 | AlphaScreen\n18 | - | IC50 | 11.8 | μM | BD1 | AlphaScreen\n19 | - | IC50 | 18.8 | μM | BD1 | AlphaScreen\n20 | - | IC50 | 0.904 | μM | BD1 | AlphaScreen\n21 | - | IC50 | 2.76 | μM | BD1 | AlphaScreen\n22 | - | IC50 | 31.5 | μM | BD1 | AlphaScreen\n23 | - | IC50 | 2.89 | μM | BD1 | AlphaScreen\n24 | - | IC50 | 7.86 | μM | BD1 | AlphaScreen\n25 | - | IC50 | 2.86 | μM | BD1 | AlphaScreen\n26 | - | IC50 | >100 | μM | BD1 | AlphaScreen\n27 | - | IC50 | 4.53 | μM | BD1 | AlphaScreen\n28 | - | IC50 | 4.96 | μM | BD1 | AlphaScreen\n29 | - | IC50 | 0.479 | μM | BD1 | AlphaScreen\n30 | - | IC50 | 20.7 | μM | BD1 | AlphaScreen\n31 | - | IC50 | 0.860 | μM | BD1 | AlphaScreen\n32 | - | IC50 | 0.637 | μM | BD1 | AlphaScreen\n33 | - | IC50 | 1.17 | μM | BD1 | AlphaScreen\n34 | - | IC50 | 3.17 | μM | BD1 | AlphaScreen\n35 | - | IC50 | 11.9 | μM | BD1 | AlphaScreen\n36 | - | IC50 | 1.62 | μM | BD1 | AlphaScreen"
+ },
+ {
+  "location": "Table 2",
+  "reply": "16 | - | - | - | BRD4 IC50 | 3.89 | μM | BD1 | AlphaScreen\n37 | - | - | - | BRD4 IC50 | 0.968 | μM | BD1 | AlphaScreen\n38 | - | - | - | BRD4 IC50 | 0.807 | μM | BD1 | AlphaScreen\n39 | - | - | - | BRD4 IC50 | 1.66 | μM | BD1 | AlphaScreen"
+ },
+ {
+  "location": "Table 3",
+  "reply": "40 | - | IC50 | 51.9 | μM | BD1 | AlphaScreen\n41 | - | IC50 | 12.9 | μM | BD1 | AlphaScreen\n42 | - | IC50 | 13.0 | μM | BD1 | AlphaScreen\n43 | - | IC50 | 0.562 | μM | BD1 | AlphaScreen\n44 | - | IC50 | 0.474 | μM | BD1 | AlphaScreen"
+ },
+ {
+  "location": "Text",
+  "reply": "32 | UMB-32 | Kd | 550 nM | nM | BD1 | unspecified\n32 | UMB-32 | Kd | 724 nM | nM | BD2 | unspecified\n8 | - | IC50 | 1.70 | μM | BD1 | AlphaScreen\n9 | - | IC50 | - | - | BD1 | AlphaScreen\n11 | - | IC50 | 11.0 | μM | BD1 | unspecified\n11 | - | IC50 | 14.1 | μM | BD2 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "11 | - | IC50 | 479 | nM | BD1 | unspecified\n32 | - | IC50 | 81.5 | nM | BD1 | unspecified\n32 | - | EC50 | 71.7 | nM | BD1 | unspecified\n32 | - | Kd | 550 | nM | BD1 | ITC\n32 | - | IC50 | 560 | nM | TAF1 | unspecified\n32 | - | IC50 | 1.3 | μM | TAF1L | unspecified\n32 | - | IC50 | 81.5 | nM | BD1 | unspecified\n32 | - | EC50 | 71.7 | nM | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

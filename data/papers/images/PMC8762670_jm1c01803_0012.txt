@@ -1,0 +1,22 @@
+Entry & ref. | Institution(s) | Biological Target, by Type/Class | Fragment Screen Method(s) | Fragment | Lead | Activity Fold Change | Comments
+---|---|---|---|---|---|---|---
+ |  |  |  | MW; cLogP | MW; cLogP |  | 
+ |  |  |  |  | Affinity/Potency (μM); LE LLE; LLE_AT | Affinity/Potency (μM); LE LLE; LLE_AT |  | 
+ |  |  |  |  | PDB Code | PDB Code |  | 
+ |  |  | Other enzyme |  |  |  |  | 
+8¹⁸ | Univ Cambridge, Comenius Univ in Bratislava | M. tuberculosis InhA | Tm, NMR (Ligand Observed) | [structure] | [structure] | >6500 | Isosteric replacement of acid moiety with sulfonamide allowed growth into additional binding pocket. Authors comment that antitubercular activity on M. tuberculosis was not achieved, despite potent InhA inhibition.
+ |  |  |  |  | MW 216; ClogP 3.1 | MW 367; ClogP 4.1 |  | 
+ |  |  |  |  | IC50 > 2000; LE < 0.25 LLE < -0.4; LLE_AT < 0.07 | IC50 0.31; LE 0.39 LLE 2.4; LLE_AT 0.25 |  | 
+ |  |  |  |  | 6SQS | 6SQL |  | 
+9¹⁹ | Taisho, Vernalis | LpxC | NMR (Ligand Observed) | [structure] | [structure] | 7000 | Two hits were progressed to potent leads (see also entry 10). The amine moiety of this glycine series chelates the Zn²⁺ ion of the metalloenzyme. This chemotype lacks antibacterial activity.
+ |  |  |  |  | MW 234; ClogP 1.4 | MW 485; ClogP 1.5 |  | 
+ |  |  |  |  | IC50 42; LE 0.37 LLE 2.9; LLE_AT 0.36 | IC50 0.0060; LE 0.33 LLE 6.7; LLE_AT 0.38 |  | 
+ |  |  |  |  | 7CIC | 7CI7 |  | 
+10¹⁹ | Taisho, Vernalis | LpxC | NMR (Ligand Observed) | [structure] | [structure] | 56000 | Antibacterial activity demonstrated vs four bacterial species with lead.
+ |  |  |  |  | MW 218; ClogP 0.9 | MW 412; ClogP -0.4 |  | 
+ |  |  |  |  | IC50 1100; LE 0.25 LLE 2.1; LLE_AT 0.29 | IC50 0.020; LE 0.35 LLE 8.1; LLE_AT 0.48 |  | 
+ |  |  |  |  | 7CIDᵈ | 7CI9ᵈ |  | 
+11²⁰ | Chinese Academy of Sciences | Lp-PLA2 (Serine-phospholipase) | Fragment Derived from Literature | [structure] | [structure] | 130000 | Covalently-binding fragment of natural product used as starting point, fused to substructure of darapladib.²¹
+ |  |  |  |  | MW 183; ClogP 0.3 | MW 614; ClogP 6.5 |  | 
+ |  |  |  |  | IC50 1700; NA ƒ | IC50 0.013ƒ; NA |  | 
+ |  |  |  |  | 6M06 | 6M07 |  |

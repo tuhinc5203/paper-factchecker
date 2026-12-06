@@ -1,0 +1,34 @@
+[
+ {
+  "location": "Table 1",
+  "reply": "1¹¹ | - | IC50 | 5.0 | μM | - | unspecified\n1¹¹ | - | IC50 | 0.0098 | μM | - | unspecified\n2¹² | - | IC50 | 2.0 | μM | - | unspecified\n2¹² | - | IC50 | 0.00010 | μM | - | unspecified\n3¹² | - | IC50 | 14 | μM | - | unspecified\n3¹² | - | IC50 | 0.013 | μM | - | unspecified"
+ },
+ {
+  "location": "Table 1",
+  "reply": "413 | - | IC50 | 220 | nM | BD1 | unspecified\n413 | - | IC50 | 0.018 | μM | BD1 | unspecified\n413 | - | LLE | 2.4 | - | BD1 | unspecified\n413 | - | LLE | 3.1 | - | BD1 | unspecified\n413 | - | IC50 | 220 | nM | BD2 | unspecified\n413 | - | IC50 | 0.018 | μM | BD2 | unspecified\n413 | - | LLE | 2.4 | - | BD2 | unspecified\n413 | - | LLE | 3.1 | - | BD2 | unspecified\n514 | - | IC50 | 16 | nM | BD1 | unspecified\n514 | - | IC50 | 0.0010 | μM | BD1 | unspecified\n514 | - | LLE | 4.7 | - | BD1 | unspecified\n514 | - | LLE | 7.3 | - | BD1 | unspecified\n514 | - | IC50 | 0.0010 | μM | BD2 | unspecified\n514 | - | LLE | 4.7 | - | BD2 | unspecified\n514 | - | LLE | 7.3 | - | BD2 | unspecified\n615 | - | IC50 | 12 | nM | BD1 | unspecified\n615 | - | IC50 | 0.014 | μM | BD1 | unspecified\n615 | - | LLE | 3.4 | - | BD1 | unspecified\n615 | - | LLE | 5.7 | - | BD1 | unspecified\n615 | - | IC50 | 0.014 | μM | BD2 | unspecified\n615 | - | LLE | 3.4 | - | BD2 | unspecified\n615 | - | LLE | 5.7 | - | BD2 | unspecified\n716 | - | IC50 | 1.1 | μM | BD1 | unspecified\n716 | - | IC50 | 1.1 | μM | BD2 | unspecified"
+ },
+ {
+  "location": "Table 1",
+  "reply": "8¹⁸ | - | IC50 | >2000 | μM | BD1 | unspecified\n8¹⁸ | - | IC50 | 0.31 | μM | BD1 | unspecified\n8¹⁸ | - | Ki | 0.000090 | μM | BD1 | unspecified\n8¹⁸ | - | Ki | 0.0060 | μM | BD1 | unspecified\n9¹⁹ | - | IC50 | 42 | μM | BD1 | unspecified\n9¹⁹ | - | IC50 | 0.0060 | μM | BD1 | unspecified\n9¹⁹ | - | Ki | 0.000090 | μM | BD1 | unspecified\n9¹⁹ | - | Ki | 0.0060 | μM | BD1 | unspecified\n10¹⁹ | - | IC50 | 1100 | μM | BD1 | unspecified\n10¹⁹ | - | IC50 | 0.020 | μM | BD1 | unspecified\n10¹⁹ | - | Ki | 0.000090 | μM | BD1 | unspecified\n10¹⁹ | - | Ki | 0.020 | μM | BD1 | unspecified"
+ },
+ {
+  "location": "Table 1",
+  "reply": "12²² | - | IC50 | 0.0017 | μM | unspecified | unspecified\n12²² | - | IC50 | 0.0017 | μM | unspecified | unspecified\n13²³ | - | IC50 | 12 | μM | unspecified | unspecified\n13²³ | - | IC50 | 0.018 | μM | unspecified | unspecified\n14²⁴ | - | IC50 | 48 | μM | unspecified | unspecified\n14²⁴ | - | IC50 | 0.11 | μM | unspecified | unspecified"
+ },
+ {
+  "location": "Table 1",
+  "reply": "16²⁶ | I-BET469 | IC50 | 0.013 | μM | BD1 | Biochemical Assay\n16²⁶ | I-BET469 | IC50 | 0.013 | μM | BD2 | Biochemical Assay\n1727 | - | IC50 | 13 | μM | BD1 | Biochemical Assay\n1727 | - | IC50 | 0.016 | μM | BD2 | Biochemical Assay\n1828 | ABBV075 | IC50 | 0.016 | μM | BD1 | Tm\n1828 | ABBV075 | IC50 | 0.016 | μM | BD2 | Tm"
+ },
+ {
+  "location": "Table 1",
+  "reply": "NONE"
+ },
+ {
+  "location": "Table 1",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

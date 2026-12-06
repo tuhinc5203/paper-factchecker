@@ -1,0 +1,34 @@
+[
+ {
+  "location": "Table 1",
+  "reply": "6 | - | IC50 | 3.0 ± 0.1 | μM | BD1 | FRET\n7 | - | IC50 | 1.3 ± 0.1 | μM | BD1 | FRET\n8 | - | IC50 | 1.55 ± 0.01 | μM | BD1 | FRET\n10 | - | IC50 | 1.62 ± 0.01 | μM | BD1 | FRET\n2 | - | IC50 | 2.4b | μM | BD1 | FRET\n1 | - | IC50 | 1.5b | μM | BD1 | FRET\n6 | - | IC50 | 0.3 ± 0.1 | μM | CBP | FRET\n7 | - | IC50 | 0.17 ± 0.04 | μM | CBP | FRET\n8 | - | IC50 | 0.5 ± 0.1 | μM | CBP | FRET\n10 | - | IC50 | 0.33 ± 0.05 | μM | CBP | FRET\n2 | - | IC50 | 0.12b | μM | CBP | FRET\n1 | - | IC50 | 0.65b | μM | CBP | FRET"
+ },
+ {
+  "location": "Table 2",
+  "reply": "13 | - | IC50 | 2.0 ± 0.1 | μM | BD1 | FRET\n13 | - | IC50 | 1.4 ± 0.1 | μM | CBP | FRET\n14 | - | IC50 | 1.84 ± 0.04 | μM | BD1 | FRET\n14 | - | IC50 | 1.5 ± 0.2 | μM | CBP | FRET\n15 | - | IC50 | 4.6 ± 0.1 | μM | BD1 | FRET\n15 | - | IC50 | 3.4 ± 0.3 | μM | CBP | FRET\n16 | - | IC50 | 1.08 ± 0.03 | μM | BD1 | FRET\n16 | - | IC50 | 1.5 ± 0.5 | μM | CBP | FRET\nISOX-DUAL | - | IC50 | 1.5 | μM | BD1 | FRET\nISOX-DUAL | - | IC50 | 0.65 | μM | CBP | FRET"
+ },
+ {
+  "location": "Table 3",
+  "reply": "ISOX-DUAL | ISOX-DUAL | IC50 | 3.6 ± 0.6 (1.5) | μM | BD1 | FRET\n21 | 21 | IC50 | 5 | μM | BD1 | FRET\n22 | 22 | IC50 | 3.2 ± 0.6 | μM | BD1 | FRET\n23 | 23 | IC50 | 8 ± 3 | μM | BD1 | FRET\n28 | 28 | IC50 | 6 ± 2 | μM | BD1 | FRET\n29 | 29 | IC50 | 1.5 ± 0.4 | μM | BD1 | FRET"
+ },
+ {
+  "location": "Table 4",
+  "reply": "30 | - | BRD4 IC50 | 160 ± 10 | nM | BD1 | FRET\n31 | - | BRD4 IC50 | 122 ± 4 | nM | BD1 | FRET\n32 | - | BRD4 IC50 | 83 ± 3 | nM | BD1 | FRET\n33 | - | BRD4 IC50 | 81 ± 4 | nM | BD1 | FRET\n34 | - | BRD4 IC50 | 65 ± 6 | nM | BD1 | FRET\n35 | - | BRD4 IC50 | 88 ± 2 | nM | BD1 | FRET\n36 | - | BRD4 IC50 | 114 ± 4 | nM | BD1 | FRET\n37 | - | BRD4 IC50 | 88 ± 2 | nM | BD1 | FRET\n38 | - | BRD4 IC50 | 74 ± 4 | nM | BD1 | FRET\n39 | - | BRD4 IC50 | 111 ± 3 | nM | BD1 | FRET\n40 | - | BRD4 IC50 | 211 ± 6 | nM | BD1 | FRET\n41 | - | BRD4 IC50 | 122 | nM | BD1 | FRET\n42 | - | BRD4 IC50 | 161 ± 6 | nM | BD1 | FRET\n43 | - | BRD4 IC50 | 133 ± 14 | nM | BD1 | FRET\n44 | - | BRD4 IC50 | 101 ± 3 | nM | BD1 | FRET\n45 | - | BRD4 IC50 | 131 ± 8 | nM | BD1 | FRET\nISOX-DUAL | - | BRD4 IC50 | 1500 | nM | BD1 | FRET"
+ },
+ {
+  "location": "Text",
+  "reply": "12 | - | IC50 | 60–210 | nM | BD1 | FRET\n12 | - | IC50 | 60–210 | nM | BD2 | FRET\n13 | - | IC50 | 60–210 | nM | BD1 | FRET\n13 | - | IC50 | 60–210 | nM | BD2 | FRET\n14 | - | IC50 | 60–210 | nM | BD1 | FRET\n14 | - | IC50 | 60–210 | nM | BD2 | FRET\n15 | - | IC50 | 60–210 | nM | BD1 | FRET\n15 | - | IC50 | 60–210 | nM | BD2 | FRET\n16 | - | IC50 | 60–210 | nM | BD1 | FRET\n16 | - | IC50 | 60–210 | nM | BD2 | FRET"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

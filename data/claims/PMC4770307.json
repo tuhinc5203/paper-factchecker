@@ -1,0 +1,22 @@
+[
+ {
+  "location": "Table 3",
+  "reply": "NONE"
+ },
+ {
+  "location": "Table 4",
+  "reply": "Brd2(1) | I-BET762 | Kd | 230 | nM | BD1 | ITC\nBrd2(1) | 28 | Kd | 780 | nM | BD1 | ITC\nBrd2(1) | RVX-208 | Kd | 5800/16900 | nM | BD1 | ITC\nBrd2(1) | MS436 | Kd | - | nM | BD1 | ITC\nBrd2(1) | olinone | Kd | 8600 | nM | BD1 | ITC\nBrd2(2) | I-BET762 | Kd | 100 | nM | BD2 | ITC\nBrd2(2) | 28 | Kd | 45 | nM | BD2 | ITC\nBrd2(2) | RVX-208 | Kd | 250/206 | nM | BD2 | ITC\nBrd2(2) | MS436 | Kd | - | nM | BD2 | ITC\nBrd2(2) | olinone | Kd | >300000 | nM | BD2 | ITC\nBrd4(1) | I-BET762 | Kd | 95 | nM | BD1 | ITC\nBrd4(1) | 28 | Kd | 520 | nM | BD1 | ITC\nBrd4(1) | RVX-208 | Kd | 1100/8930 | nM | BD1 | ITC\nBrd4(1) | MS436 | Kd | 85 | nM | BD1 | ITC\nBrd4(1) | olinone | Kd | 3400 | nM | BD1 | ITC\nBrd4(2) | I-BET762 | Kd | 65 | nM | BD2 | ITC\nBrd4(2) | 28 | Kd | 50 | nM | BD2 | ITC\nBrd4(2) | RVX-208 | Kd | 140/303 | nM | BD2 | ITC\nBrd4(2) | MS436 | Kd | 340 | nM | BD2 | ITC\nBrd4(2) | olinone | Kd | >300000 | nM | BD2 | ITC"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "ME | ME | Kd | 17 | nM | BD1 | ITC\nME | ME | Kd | 22 | nM | BD2 | ITC\nME | ME | Kd | 260 | nM | BD1 | ITC\nME | ME | Kd | 27 | nM | BD2 | ITC\nME | - | Kd | 11 | - | BD1 | ITC\nME | - | Kd | 86 | - | BD2 | ITC"
+ },
+ {
+  "location": "Text",
+  "reply": "28 | - | Kd | 800 | nM | BD1 | ITC\n28 | - | Kd | 40 | nM | BD2 | ITC\n28 | - | Kd | 800 | nM | BD1 | ITC\n28 | - | Kd | 40 | nM | BD2 | ITC\n28 | - | Kd | 800 | nM | BD1 | ITC\n28 | - | Kd | 40 | nM | BD2 | ITC\nI-BET762 | - | Kd | 800 | nM | BD1 | ITC\nI-BET762 | - | Kd | 40 | nM | BD2 | ITC"
+ }
+]

@@ -1,0 +1,10 @@
+Compound Number | Compound Structure | SmBRD3(2) Kd (ITC, nM) | pKd | HsBRD4(1) Kd (ITC, nM)
+--- | --- | --- | --- | ---
+I-BET726 (8) | [structure] | 1850 ± 361^a | 5.7 | 6.23 ± 1.98^a
+9 | [structure] | 701 ± 64.9^d | 6.2 | 64.4 ± 20.7^a
+10 | [structure] | no binding | - | -
+11 | [structure] | 1180 ± 120^c | 5.9 | -
+12 | [structure] | 553 ± 9.5^e | 6.3 | -
+13 | [structure] | 651 ± 12.7^b | 6.2 | -
+14 | [structure] | 1183 ± 86.7^b | 5.9 | -
+15 | [structure] | 364 ± 26.3^d | 6.4 | 13.5 ± 2.47^a

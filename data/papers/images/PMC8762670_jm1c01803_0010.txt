@@ -1,0 +1,19 @@
+Entry & ref. | Institution(s) | Biological Target, by Type/Class | Fragment Screen Method(s) | Fragment | Lead | Activity Fold Change | Comments
+---|---|---|---|---|---|---|---
+ |  |  |  | MW; cLogP | MW; cLogP |  | 
+ |  |  |  |  | Affinity/Potency (μM); LE LLE; LLEAT | Affinity/Potency (μM); LE LLE; LLEAT |  | 
+ |  |  |  |  | PDB Code | PDB Code |  | 
+ |  |  | Kinase |  |  |  |  | 
+1¹¹ | China Pharmaceutical Univ, Nanjing | PAK1 | Virtual Screen | [structure] | [structure] | 510 | Optimization guided by CADD studies. Selective against 26 of 28 other kinases at 100 nM.
+ |  |  |  | MW 286; ClogP 3.6 | MW 470; ClogP 4.4 |  | 
+ |  |  |  |  | IC50 5.0; LE 0.36 LLE 1.7; LLEAT 0.23 | IC50 0.0098; LE 0.32 LLE 3.6; LLEAT 0.25 |  | 
+ |  |  |  |  | N/A | N/A |  | 
+2¹² | Asahi Kasei Pharma | Protein Kinase C ζ | Biochemical Assay | [structure] | [structure] | 20000 | Screening isoquinoline fragments and merging hits into disubstituted isoquinolines. Good selectivity against 381
+ |  |  |  | MW 220, 227; ClogP 2.5, 2.3 | MW 350; ClogP 4.0 |  | 
+ |  |  |  |  | IC50 2.0, 60; LE 0.46, 0.42 LLE 3.2, 2.4; LLEAT 0.37, 0.38 | IC50 0.00010; LE 0.52 LLE 6.0; LLEAT 0.43 |  | 
+ |  |  |  |  | N/A | N/A |  | 
+ |  |  |  |  |  |  |  | kinases and efficacy in mouse collagen-induced arthritis model. First of two chemical series that are reported in the same publication (see also entry 3).
+3¹² | Asahi Kasei Pharma | Protein Kinase C ζ | Biochemical Assay | [structure] | [structure] | 1100, 2000 | Second chemical series. Highly selective with good PK in mice but lower cell-based activity than F2L table entry 2.
+ |  |  |  | MW 214, 220; ClogP 1.7, 2.7 | MW 330; ClogP 2.7 |  | 
+ |  |  |  |  | IC50 14, 26; LE 0.41, 0.37 LLE 3.1, 1.9; LLEAT 0.38, 0.27 | IC50 0.013; LE 0.43 LLE 5.2; LLEAT 0.39 |  | 
+ |  |  |  |  | N/A | N/A |  |

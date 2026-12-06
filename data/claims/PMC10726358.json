@@ -1,0 +1,38 @@
+[
+ {
+  "location": "Table 1",
+  "reply": "(R)-12 | - | pIC50 | 7.5 | - | BD1 | TR-FRET\n(R)-12 | - | pIC50 | 6.3 | - | BD2 | TR-FRET\n(S)-12 | - | pIC50 | 8.0 | - | BD1 | TR-FRET\n(S)-12 | - | pIC50 | 6.2 | - | BD2 | TR-FRET\n13 | - | pIC50 | 7.2 | - | BD1 | TR-FRET\n13 | - | pIC50 | 6.4 | - | BD2 | TR-FRET"
+ },
+ {
+  "location": "Table 2",
+  "reply": "(S)-12 | - | pIC50 | 8.0 / 6.2 | - | BD1 / BD2 | AlphaScreen\n19 | - | pIC50 | 6.2 / 5.0 | - | BD1 / BD2 | AlphaScreen\n21 | - | pIC50 | 7.8 / 5.6 | - | BD1 / BD2 | AlphaScreen\n22 | - | pIC50 | 8.0 / 5.9 | - | BD1 / BD2 | AlphaScreen\n23 | - | pIC50 | 7.9 / 5.4 | - | BD1 / BD2 | AlphaScreen\n24 | - | pIC50 | 7.6 / 5.3 | - | BD1 / BD2 | AlphaScreen\n25 | - | pIC50 | 7.7 / 5.0 | - | BD1 / BD2 | AlphaScreen\n26 | - | pIC50 | 7.0 / 4.9 | - | BD1 / BD2 | AlphaScreen\n27 | - | pIC50 | 7.5 / 4.9 | - | BD1 / BD2 | AlphaScreen\n28 | - | pIC50 | 7.9 / 5.1 | - | BD1 / BD2 | AlphaScreen\n29 | - | pIC50 | 6.8 / 5.1 | - | BD1 / BD2 | AlphaScreen\n30 | - | pIC50 | 7.6 / 4.8 | - | BD1 / BD2 | AlphaScreen\n31 | - | pIC50 | 7.8 / 4.8 | - | BD1 / BD2 | AlphaScreen\n32 | - | pIC50 | 6.7 / 4.7 | - | BD1 / BD2 | AlphaScreen\n33 | - | pIC50 | 6.5 / 4.7 | - | BD1 / BD2 | AlphaScreen\n34 | - | pIC50 | 7.6 / 4.7 | - | BD1 / BD2 | AlphaScreen\n35 | - | pIC50 | 6.7 / 4.7 | - | BD1 / BD2 | AlphaScreen\n36 | - | pIC50 | 6.3 / 4.7 | - | BD1 / BD2 | AlphaScreen"
+ },
+ {
+  "location": "Table 3",
+  "reply": "BRD4 | BRD4 | pIC50 | 7.8 | - | BD1 | TR-FRET\nBRD4 | BRD4 | pIC50 | 4.8 | - | BD2 | TR-FRET\nBRD4 | BRD4 | pKd | 7.8 | - | BD1 | BROMOscan\nBRD4 | BRD4 | pKd | 5.6 | - | BD2 | BROMOscan\nBRD4 | BRD4 | pKd | 1000 | - | BD1 | TR-FRET\nBRD4 | BRD4 | pKd | 316 | - | BD2 | BROMOscan\nBRD2 | BRD2 | pIC50 | 8.0 | - | BD1 | TR-FRET\nBRD2 | BRD2 | pIC50 | 5.4 | - | BD2 | TR-FRET\nBRD2 | BRD2 | pKd | 8.5 | - | BD1 | BROMOscan\nBRD2 | BRD2 | pKd | 5.5 | - | BD2 | BROMOscan\nBRD3 | BRD3 | pIC50 | 7.7 | - | BD1 | TR-FRET\nBRD3 | BRD3 | pIC50 | 5.1 | - | BD2 | TR-FRET\nBRD3 | BRD3 | pKd | 8.4 | - | BD1 | BROMOscan\nBRD3 | BRD3 | pKd | 5.8 | - | BD2 | BROMOscan\nBRD4 | BRD4 | pIC50 | 7.8 | - | BD1 | TR-FRET\nBRD4 | BRD4 | pIC50 | 4.8 | - | BD2 | TR-FRET\nBRD4 | BRD4 | pKd | 7.8 | - | BD1 | BROMOscan\nBRD4 | BRD4 | pKd | 5.6 | - | BD2 | BROMOscan\nBRD4 | BRD4 | pKd | 1000 | - | BD1 | TR-FRET\nBRD4 | BRD4 | pKd | 316 | - | BD2 | BROMOscan\nBRDT | BRDT | pIC50 | 7.3 | - | BD1 | TR-FRET\nBRDT | BRDT | pIC50 | 4.5 | - | BD2 | TR-FRET\nBRDT | BRDT | pKd | 8.1 | - | BD1 | BROMOscan\nBRDT | BRDT | pKd | 5.5 | - | BD2 | BROMOscan\nEP300 | EP300 | pKd | 5.0 | - | BD2 | BROMOscan\n20 non-BET bromodomains | 20 non-BET bromodomains | pKd | ≤4.8 | - | BD2 | BROMOscan"
+ },
+ {
+  "location": "Text",
+  "reply": "olinone | olinone | Kd | 3.4 | μM | BD1 | unspecified  \ntrisubstituted imidazole 4 | trisubstituted imidazole 4 | IC50 | 1.8 | μM | BD1 | unspecified  \ntricyclic LT052 | tricyclic LT052 | IC50 | 88 | nM | BD1 | unspecified  \nbenzimidazole 6 | benzimidazole 6 | IC50 | 0.25 | μM | BD1 | unspecified  \nDW34 | DW34 | Kd | 12 | nM | BD1 | unspecified  \nGSK778 | GSK778 | IC50 | <100 | nM | BD1 | unspecified  \nGSK789 | GSK789 | IC50 | 32 | nM | BD1 | unspecified"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ },
+ {
+  "location": "Text",
+  "reply": "(S)-12 | (S)-12 | pIC50 | 8.0 | - | BD1 | AlphaScreen\n19 | 19 | pIC50 | <4 | - | BD1 | AlphaScreen\n21 | 21 | pIC50 | <4 | - | BD1 | AlphaScreen\n21 | 21 | pIC50 | 500 | nM | BD1 | other\n21 | 21 | pIC50 | 500 | nM | BD2 | other"
+ },
+ {
+  "location": "Text",
+  "reply": "31 | 31 | pIC50 | 6.9 | - | BD1 | other\n31 | 31 | pIC50 | 7.8 | - | BD1 | other\n31 | 31 | pIC50 | 7.0 | - | BD1 | other\n30 | 30 | pIC50 | 8.0 | - | BD1 | other\n30 | 30 | pIC50 | 8.0 | - | BD1 | other\n34 | 34 | pIC50 | 7.8 | - | BD1 | other\n35 | 35 | pIC50 | 7.8 | - | BD1 | other\n36 | 36 | pIC50 | 7.8 | - | BD1 | other"
+ },
+ {
+  "location": "Text",
+  "reply": "31 | - | pKd | 8.1 | - | BD1 | TR-FRET"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

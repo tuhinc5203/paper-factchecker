@@ -1,0 +1,9 @@
+Compound Numbers | Compound Structure | SmBRD3(2) K<sub>d</sub> (ITC, nM) (R=H) | Schistosoma Phenotype EC<sub>50</sub> (µM) (R=Et) | Schistosoma Movement EC<sub>50</sub> (µM) (R=Et)
+11 (R=H) |  | 1180 ± 120<sup>b</sup> | 2.43 (1.833 - 3.213)<sup>b</sup> | 3.92 (1.786 - 8.599)<sup>b</sup>
+18 (R=Et)
+13 (R=H) |  | 651 ± 12.7<sup>a</sup> | 2.97 (1.912 - 3.671)<sup>b</sup> | 1.81 (1.023 - 2.434)<sup>b</sup>
+20 (R=Et)
+14 (R=H) |  | 1183 ± 86.7<sup>a</sup> | 2.14 (1.595 - 3.113)<sup>b</sup> | 2.85 (1.968 - 4.180)<sup>b</sup>
+21 (R=Et)
+15 (R=H) |  | 364 ± 26.3<sup>a</sup> | 1.11 (0.6058 - 2.135)<sup>b</sup> | 3.30 (2.193 - 4.638)<sup>b</sup>
+22 (R=Et)

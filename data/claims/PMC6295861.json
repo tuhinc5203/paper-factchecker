@@ -1,0 +1,10 @@
+[
+ {
+  "location": "Text",
+  "reply": "1 | - | IC50 | 490 | nM | BD1 | other\n1 | - | IC50 | 30 | nM | BD1 | other\nCCT250006 | CCT250006 | IC50 | ≤ 3.0 | nM | BD1 | other\nCCT245232 | CCT245232 | KD | 38 | nM | BD1 | other\nBI-2536 | BI-2536 | IC50 | 0.83 | nM | BD1 | other\nBI-2536 | BI-2536 | IC50 | 25–37 | nM | BD1 | other"
+ },
+ {
+  "location": "Text",
+  "reply": "NONE"
+ }
+]

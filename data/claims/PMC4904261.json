@@ -1,0 +1,34 @@
+[
+ {
+  "location": "Table 1",
+  "reply": "GSK5959a | - | pIC50 | 7.1 | - | BD1/2 | TR-FRET\nGSK5959a | - | pKd | 8.0 | - | BD1/2 | BROMOscan\nGSK5959a | - | pIC50 | 6.0 | - | BD1/2 | NanoBRET\nGSK5959a | - | pIC50 | 5.2/4.5 | - | BD1/2 | TR-FRET\nGSK5959a | - | pIC50 | <4.3/<4.3a | - | BD1/2 | TR-FRET"
+ },
+ {
+  "location": "Table 2",
+  "reply": "[structure] | - | pIC50 | 7.1 | - | BD1 | AlphaScreen\n[structure] | - | pIC50 | 7.3 | - | BD1 | AlphaScreen\nMe | - | pIC50 | 5.8 | - | BD1 | AlphaScreen\n[structure] | - | pIC50 | 6.9 | - | BD1 | AlphaScreen\n[structure] | - | pIC50 | 7.5 | - | BD1 | AlphaScreen"
+ },
+ {
+  "location": "Table 3",
+  "reply": "6-12 | - | pIC50 | 7.5 | - | BD1 | other\n6-12 | - | pIC50 | 6.9 | - | BD1 | other\n6-12 | - | pIC50 | 7.0 | - | BD1 | other\n6-12 | - | pIC50 | 6.5 | - | BD1 | other\n6-12 | - | pIC50 | 6.5 | - | BD1 | other"
+ },
+ {
+  "location": "Table 4",
+  "reply": "R | - | pIC50 | 5.8 | - | BD1 | AlphaScreen\nR | - | pIC50 | 6.0 | - | BD1 | AlphaScreen\nR | - | pIC50 | 5.9 | - | BD1 | AlphaScreen\nR | - | pIC50 | 6.1 | - | BD1 | AlphaScreen\nR | - | pIC50 | 5.8 | - | BD1 | AlphaScreen\nR | - | pIC50 | 6.3 | - | BD1 | AlphaScreen\nR | - | pIC50 | 7.5 | - | BD1 | AlphaScreen\nR | - | pIC50 | 5.7 | - | BD1 | AlphaScreen\nR | - | pIC50 | 7.2 | - | BD1 | AlphaScreen\nR | - | pIC50 | 5.9 | - | BD1 | AlphaScreen\nR | - | pIC50 | 6.1 | - | BD1 | AlphaScreen\nR | - | pIC50 | 6.9 | - | BD1 | AlphaScreen\nR | - | pIC50 | 7.5 | - | BD1 | AlphaScreen\nR | - | pIC50 | 7.0 | - | BD1 | AlphaScreen\nR | - | pIC50 | 5.7 | - | BD1 | AlphaScreen"
+ },
+ {
+  "location": "Table 5",
+  "reply": "NONE"
+ },
+ {
+  "location": "Table 6",
+  "reply": "1 | - | pIC50 | 7.1 | - | BD1 | AlphaScreen\n27 | - | pIC50 | 6.0 | - | BD1 | AlphaScreen\n38 | - | pIC50 | 5.0 | - | BD1 | AlphaScreen\nR | - | pIC50 | 72 | - | BD1 | AlphaScreen\n# | - | pIC50 | 8 | - | BD1 | AlphaScreen\n[structure] | 27 | pIC50 | 6.0 | - | BD1 | AlphaScreen\n[structure] | 1 | pIC50 | 7.1 | - | BD1 | AlphaScreen\nHN | 28 | pIC50 | 5.5 | - | BD1 | AlphaScreen\nHN | 30 | pIC50 | 8.3 | - | BD1 | AlphaScreen\n[structure] | 32 | pIC50 | 8.1 | - | BD1 | AlphaScreen\nHN | 34 | pIC50 | 7.1 | - | BD1 | AlphaScreen\n[structure] | 36 | pIC50 | 6.7 | - | BD1 | AlphaScreen\n[structure] | 37 | pIC50 | 6.9 | - | BD1 | AlphaScreen\n[structure] | 29 | pIC50 | 6.7 | - | BD1 | AlphaScreen\nHN | 31 | pIC50 | 5.9 | - | BD1 | AlphaScreen\n[structure] | 33 | pIC50 | 7.8 | - | BD1 | AlphaScreen\nHN | 35 | pIC50 | 6.9 | - | BD1 | AlphaScreen\n[structure] | 37 | pIC50 | 6.9 | - | BD1 | AlphaScreen"
+ },
+ {
+  "location": "Table 7",
+  "reply": "34a | - | pIC50 | 4.7a | - | BD1/2 | TR-FRET\n34a | - | pIC50 | <4.3 | - | BD1/2 | TR-FRET\n34a | - | pKd | 9.5 | - | BD1/2 | BROMOscan\n34a | - | pIC50 | 7.7 | - | BD1/2 | NanoBRET\n34a | - | pIC50 | 5.1/4.8 | - | BD1/2 | TR-FRET\n34a | - | pIC50 | 8.1 | - | BD1/2 | TR-FRET\n34a | - | - | >1600-fold | - | - | BROMOscan"
+ },
+ {
+  "location": "Text",
+  "reply": "34 | GSK6853 | pKd | 9.5 | - | BD1 | BROMOscan\n34 | GSK6853 | pIC50 | 8.6 | - | BD1 | other\n34 | GSK6853 | pIC50 | 7.7 | - | BD1 | NanoBRET\n34 | GSK6853 | pKd | 9.5 | - | BD1 | BROMOscan\n34 | GSK6853 | pKd | 9.5 | - | BD1 | BROMOscan\n34 | GSK6853 | pIC50 | 8.6 | - | BD1 | other\n34 | GSK6853 | pIC50 | 7.7 | - | BD1 | NanoBRET\n34 | GSK6853 | pKd | 9.5 | - | BD1 | BROMOscan\n34 | GSK6853 | pKd | 9.5 | - | BD1 | BROMOscan\n34 | GSK6853 | pIC50 | 8.6 | - | BD1 | other\n34 | GSK6853 | pIC50 | 7.7 | - | BD1 | NanoBRET"
+ }
+]
