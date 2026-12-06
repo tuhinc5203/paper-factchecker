@@ -135,7 +135,7 @@ python3.11 -m venv .venv
 .venv/bin/python pipeline.py
 ```
 
-The model replies and the image-table transcripts are already in `data/claims/`, `data/injected/` and `data/papers/images/*.txt`. So a fresh run downloads the papers and ChEMBL data but doesn't need the models. Delete those folders to redo extraction from scratch: Qwen3-4B (~8 GB) and Qwen3-VL-4B (~9 GB) download from Hugging Face on first use, and extraction took about an hour on an Apple M5. If Europe PMC or ChEMBL have changed a paper since, only the changed chunks are sent to the model again.
+The model replies and the image-table transcripts are already in `data/claims/`, `data/injected/` and `data/papers/images/*.txt`. So a fresh run downloads the papers and ChEMBL data (about 25 minutes, almost all of it API calls) but doesn't need the models. Delete those folders to redo extraction from scratch: Qwen3-4B (~8 GB) and Qwen3-VL-4B (~9 GB) download from Hugging Face on first use, and extraction took about an hour on an Apple M5. If Europe PMC or ChEMBL have changed a paper since, only the changed chunks are sent to the model again.
 
 **Run the evaluation** (writes `results/metrics.json`):
 
