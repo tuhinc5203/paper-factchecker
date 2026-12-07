@@ -123,7 +123,7 @@ Every number below comes from `results/metrics.json`.
 Requires Python 3.11 and about 20 GB of disk space if the models have to be downloaded. A Mac with Apple silicon or an NVIDIA GPU is strongly recommended; CPU works but is slow.
 
 ```bash
-git clone <this repo's URL> paper-factchecker
+git clone https://github.com/tuhinc5203/paper-factchecker.git
 cd paper-factchecker
 python3.11 -m venv .venv
 .venv/bin/pip install -r requirements.txt
