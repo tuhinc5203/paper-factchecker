@@ -72,6 +72,9 @@ The agent rarely called its tool in practice, so compound resolution and ChEMBL 
 - Ranges ("30–90 μM") are rejected.
 - Paired cells ("8.0 / 6.2") are split only when the bromodomains are paired too.
 - A value is dropped if it belongs to another protein. That means the table row names one, the column header names one, or, in a sentence, the protein it's tied to isn't BRD4 ("470 nM against ALK", "PLK1, IC50 = 0.83 nM").
+- **Cell and organism values are dropped** (`cell_context`). The model often labels cell-growth, cytotoxicity or cytokine values as BRD4 binding. A sentence value is dropped when the words around it are about cells ("IL-6 from THP-1 cells (IC50 = 13 nM)", "724 nM cellular potency", "…, respectively, in an MTS cytotoxicity assay"), unless they name a binding assay (TR-FRET, AlphaScreen, ITC…). A table value is dropped when its column header, or the caption, is only about cells. NanoBRET (BRD4 engagement inside cells) is kept.
+- **Turned-around tables** (compounds as columns, proteins as rows) must line up (`under_header_label`). The value has to sit in that compound's column, and in its pIC50 column rather than its ΔTm column when each compound has both.
+- A number only counts as the value when it stands on its own. It can't be part of a label ("MX-1", "3a"), one end of a range ("14–36 nM") or a digit inside a decimal; table footnote marks ("1.5b") are allowed.
 
 **Tolerance rules** (all in `config.py`):
 - **Same paper:** a claim is paired with ChEMBL records for the same molecule from the same document. The record must share the measurement family (IC50 with pIC50), be biochemical vs cellular in the same way, be on the wild-type protein, and be on the same bromodomain when ChEMBL's assay description names one. It's a `match` if the values agree within **1.2x** (rounding), with `<` and `>` treated as ranges. Ratios near 1000x or 1,000,000x are tagged `likely_unit_slip`.
@@ -82,7 +85,7 @@ The agent rarely called its tool in practice, so compound resolution and ChEMBL 
 1. **Silver standard.** ChEMBL's curated records from these 34 papers act as the answer key. *Recall* is the share of those records the extractor found with a consistent value. *Agreement* is the share of checkable claims that match. ChEMBL curates only part of each paper, so this is a lower bound on precision.
 2. **Error injection (the new benchmark).** Known errors are planted in copies of table rows and sentences whose values ChEMBL confirms: **x1000 unit slips**, **swapped digits** and **dropped decimal points**. The full pipeline, including the model, then runs again on the corrupted text. This measures how many planted errors get flagged, whether clean values nearby get flagged by mistake, and whether the model quietly "corrects" a planted value instead of copying it.
 3. **ChEMBL's own error labels.** Records ChEMBL marks with a `data_validity_comment`: did the pipeline flag them too?
-4. **Hand-labeled gold set.** `eval/gold_template.csv` has 30 flagged mismatches and 30 random claims from 18 papers, each to be marked correct or incorrect by hand.
+4. **Hand-labeled gold set.** `eval/gold_template.csv` has all 10 flagged mismatches and 30 random claims from 17 papers, each to be marked correct or incorrect by hand (`label_gold.py` shows them one at a time).
 5. **Baseline.** A plain regex extractor (column headers with IC50/Kd/Ki, or "compound X … IC50 … 12 nM" in a sentence) runs through the same resolve and compare steps.
 6. **Classical ML on top.** A scikit-learn classifier tries to predict which claims ChEMBL will disagree with, using only features known without ChEMBL.
 
@@ -92,29 +95,31 @@ Every number below comes from `results/metrics.json`.
 
 | | LLM agent | Regex baseline |
 |---|---|---|
-| ChEMBL same-paper values recovered (514 total) | **188 (37%)** | 92 (18%) |
-| Agreement when ChEMBL has the value | **83%** | 71% |
-| Planted errors caught | **35 / 37 (95%)** | 18 / 37 (49%) |
-| … x1000 unit slips | 15 / 15 | 7 / 15 |
-| … dropped decimal points | 14 / 15 | 8 / 15 |
-| … swapped digits | 6 / 7 | 3 / 7 |
-| Clean values in the same chunks flagged by mistake | **0 / 40** | 0 / 24 |
+| ChEMBL same-paper values recovered (514 total) | **181 (35%)** | 92 (18%) |
+| Agreement when ChEMBL has the value | **94%** | 83% |
+| Planted errors caught | **38 / 38 (100%)** | 18 / 38 (47%) |
+| … x1000 unit slips | 15 / 15 | 6 / 15 |
+| … dropped decimal points | 12 / 12 | 6 / 12 |
+| … swapped digits | 11 / 11 | 6 / 11 |
+| Clean values in the same chunks flagged by mistake | **0 / 39** | 0 / 24 |
 | Planted values the model "corrected" to the true value | 0 | n/a |
 
-- **Claims.** The agent read 657 claims (109 from image tables); 455 were grounded in the text and 401 of those were resolved to a ChEMBL molecule. Against the same paper's ChEMBL record, grounded claims came out as 175 match, **36 mismatch**, 190 not in ChEMBL and 54 unresolved. Each mismatch is listed in the app with the paper's sentence next to ChEMBL's record.
-- **Error injection.** Whenever a planted wrong value was extracted, the compare step flagged it (35 of 36 times for the agent). The agent's advantage over regex comes from finding the values at all, not from checking them better.
-- **Cross-paper.** Only 11 claims had at least 2 other papers to compare with: 10 consistent, 1 outlier. Most compounds in these papers are new analogs that no other paper reports.
+- **Claims.** After the parsing rules, the agent's claims number 559 (90 from image tables); 296 were grounded in the text and 259 of those were resolved to a ChEMBL molecule. Against the same paper's ChEMBL record, grounded claims came out as 168 match, **10 mismatch**, 81 not in ChEMBL and 37 unresolved. Each mismatch is listed in the app with the paper's sentence next to ChEMBL's record.
+- **Effect of the cell-assay filter and table alignment.** Before these two rules there were 36 mismatches (agreement 83%); most were the model's own mistakes: cell-growth or cytotoxicity values read as BRD4 binding, and ΔTm or other compounds' columns read from one turned-around table. The rules removed 26 of them while keeping 168 of the 175 ChEMBL-confirmed matches (the 7 lost were range endpoints or cell values that happened to equal ChEMBL's number).
+- **Error injection.** Every planted wrong value was extracted and flagged (38 of 38 for the agent). The agent's advantage over regex comes from finding the values at all, not from checking them better.
+- **Cross-paper.** Only 9 claims had at least 2 other papers to compare with: 8 consistent, 1 outlier. Most compounds in these papers are new analogs that no other paper reports.
 - **ChEMBL's own error labels.** Only 3 records from these papers carry one (all "Outside typical range"), and none were extracted, so this eval can't say anything here.
-- **Classifier.** Logistic regression and gradient boosting reach ROC AUC 0.81 and 0.87 on a random split, but only **0.44 and 0.52 when tested on papers they haven't seen**, which is chance. Mismatches cluster in a few papers, so the model learns paper quirks, not general signs of error. Its predictions are not used anywhere.
+- **Classifier.** With only 10 mismatches left (base rate 6%), logistic regression and gradient boosting reach ROC AUC 0.95 and 0.85 on a random split, but only **0.49 and 0.38 when tested on papers they haven't seen**, which is chance. Mismatches cluster in a few papers, so the model learns paper quirks, not general signs of error. Its predictions are not used anywhere.
 - **Hand-labeled gold set.** Pending: `eval/gold_template.csv` has not been labeled yet.
 
 ![Spread of reported IC50s across papers](results/spread_plot.png)
 
 ### Limitations
 
-- **ChEMBL can be wrong too.** A `mismatch` means "worth a human look", not "the paper is wrong". Some mismatches are the agent's own extraction errors. One transposed table (PMC3906316) produces a third of them.
+- **ChEMBL can be wrong too.** A `mismatch` means "worth a human look", not "the paper is wrong". Some mismatches are still the agent's own extraction errors, for example a value for another protein that the sentence doesn't name next to the number.
 - **Recall is limited by figures and images.** 50 tables in 19 papers are published only as pictures, and 31 of them have no public image link (PMC blocks automated downloads, and this project doesn't work around that). Values in figures and supplementary files are never read.
-- **No chemical structures.** Papers draw their compounds, so compounds are matched by label and name, not by InChIKey. 54 grounded claims stay unresolved.
+- **No chemical structures.** Papers draw their compounds, so compounds are matched by label and name, not by InChIKey. 37 grounded claims stay unresolved.
+- **The cell-assay filter is a word list.** It can miss cell values that aren't described with the usual words, and it can't split "biochemical and cellular values of 11.0 and 14.1 μM, respectively".
 - **BD1/BD2 swaps weren't tested** by error injection: no claim qualified, because a swap is only visible when ChEMBL has the other bromodomain's value from the same paper.
 - **Small, single-target sample:** 34 open-access BRD4 papers. A small 4B model was chosen so everything runs free on a laptop; a larger model would likely extract more.
 

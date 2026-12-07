@@ -10,50 +10,50 @@
   "silver_standard": {
     "llm": {
       "papers_with_chembl_potency_records": 29,
-      "claims_extracted": 657,
-      "claims_grounded": 455,
-      "claims_from_image_tables": 109,
-      "grounded_claims_resolved_to_chembl_molecule": 401,
+      "claims_extracted": 559,
+      "claims_grounded": 296,
+      "claims_from_image_tables": 90,
+      "grounded_claims_resolved_to_chembl_molecule": 259,
       "chembl_same_paper_records": 514,
-      "chembl_records_found": 188,
-      "recall_vs_chembl": 0.366,
+      "chembl_records_found": 181,
+      "recall_vs_chembl": 0.352,
       "recall_vs_chembl_papers_with_image_tables": 0.43,
       "median_paper_recall": 0.091,
       "same_paper_status_of_grounded_claims": {
-        "not_in_chembl": 190,
-        "match": 175,
-        "unresolved": 54,
-        "mismatch": 36
+        "match": 168,
+        "not_in_chembl": 81,
+        "unresolved": 37,
+        "mismatch": 10
       },
-      "agreement_rate_when_chembl_has_the_value": 0.829,
-      "precision_lower_bound": 0.385,
+      "agreement_rate_when_chembl_has_the_value": 0.944,
+      "precision_lower_bound": 0.568,
       "likely_unit_slips": 2,
       "cross_paper_status": {
-        "too_few_papers": 388,
-        "not_checked": 258,
-        "consistent": 10,
+        "not_checked": 301,
+        "too_few_papers": 249,
+        "consistent": 8,
         "outlier": 1
       }
     },
     "regex_baseline": {
       "papers_with_chembl_potency_records": 29,
-      "claims_extracted": 291,
-      "claims_grounded": 291,
-      "claims_from_image_tables": 67,
-      "grounded_claims_resolved_to_chembl_molecule": 228,
+      "claims_extracted": 205,
+      "claims_grounded": 205,
+      "claims_from_image_tables": 32,
+      "grounded_claims_resolved_to_chembl_molecule": 156,
       "chembl_same_paper_records": 514,
       "chembl_records_found": 92,
       "recall_vs_chembl": 0.179,
       "recall_vs_chembl_papers_with_image_tables": 0.323,
       "median_paper_recall": 0.0,
       "same_paper_status_of_grounded_claims": {
-        "not_in_chembl": 102,
         "match": 89,
-        "unresolved": 63,
-        "mismatch": 37
+        "not_in_chembl": 49,
+        "unresolved": 49,
+        "mismatch": 18
       },
-      "agreement_rate_when_chembl_has_the_value": 0.706,
-      "precision_lower_bound": 0.306,
+      "agreement_rate_when_chembl_has_the_value": 0.832,
+      "precision_lower_bound": 0.434,
       "likely_unit_slips": 1
     }
   },
@@ -67,35 +67,35 @@
     "flagged_mismatch": 0
   },
   "gold_template": {
-    "rows": 60,
-    "flagged_mismatch": 30,
+    "rows": 40,
+    "flagged_mismatch": 10,
     "random_claims": 30,
-    "random_claim_papers": 18,
+    "random_claim_papers": 17,
     "answered": 0
   },
   "error_risk_classifier": {
-    "training_claims": 211,
-    "mismatches": 36,
-    "papers": 18,
-    "base_rate": 0.171,
+    "training_claims": 178,
+    "mismatches": 10,
+    "papers": 17,
+    "base_rate": 0.056,
     "logistic_regression": {
       "random_split": {
-        "roc_auc": 0.808,
-        "average_precision": 0.447
+        "roc_auc": 0.952,
+        "average_precision": 0.508
       },
       "split_by_paper": {
-        "roc_auc": 0.437,
-        "average_precision": 0.217
+        "roc_auc": 0.488,
+        "average_precision": 0.075
       }
     },
     "gradient_boosting": {
       "random_split": {
-        "roc_auc": 0.865,
-        "average_precision": 0.581
+        "roc_auc": 0.849,
+        "average_precision": 0.577
       },
       "split_by_paper": {
-        "roc_auc": 0.52,
-        "average_precision": 0.217
+        "roc_auc": 0.378,
+        "average_precision": 0.071
       }
     }
   },
@@ -175,60 +175,52 @@
   },
   "error_injection": {
     "llm": {
-      "planted_errors": 37,
-      "chunks": 21,
-      "caught": 35,
-      "detection_rate": 0.946,
-      "detection_rate_when_planted_value_extracted": 0.972,
-      "model_restored_original_value": 0,
-      "outcomes": {
-        "caught": 35,
-        "extracted_not_flagged": 1,
-        "not_extracted": 1
-      },
-      "by_kind": {
-        "dropped_decimal": {
-          "caught": 14,
-          "extracted_not_flagged": 1,
-          "not_extracted": 0
-        },
-        "swapped_digits": {
-          "caught": 6,
-          "extracted_not_flagged": 0,
-          "not_extracted": 1
-        },
-        "unit_slip": {
-          "caught": 15,
-          "extracted_not_flagged": 0,
-          "not_extracted": 0
-        }
-      },
-      "clean_claims_rechecked": 40,
-      "clean_claims_falsely_flagged": 0
-    },
-    "regex_baseline": {
-      "planted_errors": 37,
-      "chunks": 21,
-      "caught": 18,
-      "detection_rate": 0.486,
+      "planted_errors": 38,
+      "chunks": 20,
+      "caught": 38,
+      "detection_rate": 1.0,
       "detection_rate_when_planted_value_extracted": 1.0,
       "model_restored_original_value": 0,
       "outcomes": {
-        "not_extracted": 19,
+        "caught": 38
+      },
+      "by_kind": {
+        "dropped_decimal": {
+          "caught": 12
+        },
+        "swapped_digits": {
+          "caught": 11
+        },
+        "unit_slip": {
+          "caught": 15
+        }
+      },
+      "clean_claims_rechecked": 39,
+      "clean_claims_falsely_flagged": 0
+    },
+    "regex_baseline": {
+      "planted_errors": 38,
+      "chunks": 20,
+      "caught": 18,
+      "detection_rate": 0.474,
+      "detection_rate_when_planted_value_extracted": 1.0,
+      "model_restored_original_value": 0,
+      "outcomes": {
+        "not_extracted": 20,
         "caught": 18
       },
       "by_kind": {
         "dropped_decimal": {
-          "caught": 8,
-          "not_extracted": 7
+          "caught": 6,
+          "not_extracted": 6
         },
         "swapped_digits": {
-          "caught": 3,
-          "not_extracted": 4
+          "caught": 6,
+          "not_extracted": 5
         },
         "unit_slip": {
-          "caught": 7,
-          "not_extracted": 8
+          "caught": 6,
+          "not_extracted": 9
         }
       },
       "clean_claims_rechecked": 24,

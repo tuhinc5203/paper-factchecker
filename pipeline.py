@@ -489,21 +489,73 @@ def parse_value(text: str) -> tuple[str, float] | None:
     return relation, float(m.group(2))
 
 
-def ground_claim(label: str, value_text: str, chunk: str) -> str:
+def number_finder(number: str, footnotes: bool = False):
+    """A search for the number as a value on its own: not part of a word or label ('IC50', 'MX-1',
+    '3a'), and not one end of a range ('14–36 nM', '180 nM–2.3 μM'). In tables a letter right
+    after the number is a footnote mark ('1.5b'), so allow it there."""
+    letter = "" if footnotes else r"(?![a-z](?![A-Za-z]))"
+    pattern = re.compile(rf"(?<![\w.])(?<![A-Za-z]-){re.escape(number)}(?!\d){letter}")
+    def search(text: str):
+        for m in pattern.finditer(text):
+            if re.match(r"\s*(?:[nμµu]?M)?\s*[–-]\s*\d", text[m.end():]):
+                continue
+            if re.search(r"\d\s*(?:[nμµu]?M)?\s*[–-]\s*$", text[max(0, m.start() - 8):m.start()]):
+                continue
+            return m
+        return None
+    return search
+
+
+def cells_of(row: str) -> list[str]:
+    return [c.strip() for c in row.split(" | ")]
+
+
+def under_header_label(label: str, kind: str | None, row: str, header: list[str], has_number) -> bool:
+    """For a turned-around table (compounds as columns, proteins as rows), is the value in a
+    column that belongs to this compound? A compound's header cell may span several data columns
+    (e.g. ΔTm and pIC50 for each compound); then the sub-header must name the measurement too."""
+    cells = cells_of(row)
+    hits = [i for i, c in enumerate(cells) if has_number(c)]
+    for h in header:
+        head = cells_of(h)
+        where = [j for j, c in enumerate(head) if c.lower() == label.lower()]
+        if not where or len(head) < 2:
+            continue
+        j = where[0]
+        if len(head) == len(cells):
+            cols = {j}
+        elif (len(cells) - 1) % (len(head) - 1) == 0 and j >= 1:
+            span = (len(cells) - 1) // (len(head) - 1)
+            cols = set(range(1 + (j - 1) * span, 1 + j * span))
+        else:
+            return False
+        sub = next((cells_of(s) for s in header if s != h and len(cells_of(s)) == len(cells)), None)
+        for i in hits:
+            if i not in cols:
+                continue
+            if sub and kind and len(cols) > 1 and not re.search(rf"(?<![a-z]){re.escape(kind)}", sub[i], re.I):
+                continue  # e.g. a ΔTm column next to the pIC50 column
+            return True
+    return False
+
+
+def ground_claim(label: str, value_text: str, chunk: str, kind: str | None = None) -> str:
     """Find the table row or sentence of the chunk that holds the printed value as a whole number
-    and the compound label as a whole word (for turned-around tables the label may sit in a header
-    row). Captions and table notes don't count. Returns it as the claim's quote, or '' if not found."""
+    and the compound label as a whole word. In a turned-around table the label sits in a header
+    row, and the value must then be in that compound's column (and in the column for the claimed
+    measurement, if the header says). Captions and table notes don't count. Returns the row or
+    sentence as the claim's quote, or '' if not found."""
     m = re.search(r"\d+(?:\.\d+)?", value_text)
     if not m:
         return ""
-    has_number = re.compile(rf"(?<![\w.]){re.escape(m.group())}(?![\d])").search
-    has_label = re.compile(rf"(?<![\w]){re.escape(label)}(?![\w])", re.I).search
+    has_number, in_cell = number_finder(m.group()), number_finder(m.group(), footnotes=True)
+    has_label = re.compile(rf"(?<![\w.]){re.escape(label)}(?![\w]|\.\d)", re.I).search
     rows = [l for l in chunk.split("\n") if " | " in l and not l.startswith("[TABLE")]
-    header = "\n".join(rows[:2])
+    header = rows[:2]
     for row in rows:
-        if has_number(row) and (has_label(row) or has_label(header)):
+        if in_cell(row) and (has_label(row) or under_header_label(label, kind, row, header, in_cell)):
             return row.strip()
-    prose = "\n".join(l for l in chunk.split("\n") if not l.startswith("[TABLE"))
+    prose = "\n".join(l for l in chunk.split("\n") if not l.startswith("[TABLE") and " | " not in l)
     for sentence in re.split(r"(?<=[.;])\s+", prose.replace("\n", " ")):
         if has_number(sentence) and has_label(sentence):
             return sentence.strip()
@@ -573,6 +625,56 @@ def from_other_protein(quote: str, value: str, chunk: str) -> bool:
     return column is not None and column < len(head_cells) and names_other_protein(head_cells[column])
 
 
+CELL_WORDS = re.compile(
+    r"\bcells?\b|cellular|cell[- ](?:line|growth|viability|based)|cytotox|antiprolif|proliferat|"
+    r"growth inhibition|\bGI50|whole blood|\bhWB\b|\bp?DC50|\bD_?max|MV4[;-]?11|MOLM-?13|RS4;?11|"
+    r"HL-?60|THP-?1|HeLa|HEK-?293|MDA-MB|\bIL-6\b|MCP-1|c-?Myc|reporter|\bMTS\b|CellTiter|\bCTG\b|"
+    r"in vivo|xenograft|schistosom", re.I)
+
+
+def cell_context(quote: str, value: str, chunk: str) -> bool:
+    """True if the value is a cell (or organism) measurement, not binding to the BRD4 protein.
+    Sentences: the words just before the value and up to the next number ('IL-6 from THP-1 cells
+    (IC50 = 13 nM)', '724 nM cellular potency'), or the shared tail of a '..., respectively' list.
+    Tables: the value's column header, or a caption about cells only. NanoBRET (BRD4 target
+    engagement in cells) and windows that name a binding assay ('in a TR-FRET methodology') or
+    say 'biochemical' are kept."""
+    keep = re.compile(r"NanoBRET|biochemical|AlphaScreen|AlphaLISA|FRET|HTRF|\bITC\b|BROMOscan|\bFP\b|polarization", re.I)
+    number = re.search(r"\d+(?:\.\d+)?", value)
+    if not number:
+        return False
+    cells = cells_of(quote)
+    find = number_finder(number.group(), footnotes=len(cells) > 1)
+    if len(cells) < 2:
+        at = find(quote)
+        if not at:
+            return False
+        after = quote[at.end():]
+        after = after[:next((m.start() for m in re.finditer(r"(?<![A-Za-z(\d.;-])\d|\.(?=\d|\s|$)", after)), len(after))]
+        window = quote[max(0, at.start() - 70):at.start()] + after
+        resp = re.search(r"respectively", quote[at.end():])
+        if resp:  # '... 794 and 616 nM, respectively, in an MTS cytotoxicity assay'
+            tail = quote[at.end():at.end() + resp.end() + 60]
+            window += re.split(r"\.(?=\d|\s|$)", tail[resp.start():], maxsplit=1)[0] + quote[at.end():at.end() + resp.start()]
+        return bool(CELL_WORDS.search(window)) and not keep.search(window)
+    lines = chunk.split("\n")
+    header = [l for l in lines if " | " in l and not l.startswith("[TABLE")][:2]
+    biochem = re.compile(r"bind|AlphaScreen|FRET|ITC|BROMOscan|\bK[dDi]\b|biochem|inhibition of BRD|"
+                         r"BRD4\S* IC50|BD[12]|BRD4\s?\(", re.I)
+    caption = " ".join(l for l in lines if l.startswith("[TABLE]"))
+    for about in (caption, caption + " " + " ".join(header)):
+        if CELL_WORDS.search(about) and not biochem.search(about):
+            return True  # a table about cells only (by its caption, or caption and headers)
+    column = next((i for i, c in enumerate(cells) if find(c)), None)
+    if column is None:
+        return False
+    for h in header:
+        head = cells_of(h)
+        if len(head) == len(cells) and CELL_WORDS.search(head[column]) and not keep.search(head[column]):
+            return True
+    return False
+
+
 def parse_claim_line(line: str, location: str, chunk: str) -> list[Claim]:
     """Parse one 'label | name | type | value | unit | bromodomain | assay' line into claims.
     A paired cell such as '8.0 / 6.2' with bromodomain 'BD1 / BD2' becomes two claims."""
@@ -599,9 +701,11 @@ def parse_claim_line(line: str, location: str, chunk: str) -> list[Claim]:
         parsed = parse_value(value)
         if parsed is None:
             continue
-        quote = ground_claim(label, value.strip(), chunk)
+        quote = ground_claim(label, value.strip(), chunk, kind)
         if quote and from_other_protein(quote, value.strip(), chunk):
             continue
+        if quote and assay != "NanoBRET" and cell_context(quote, value.strip(), chunk):
+            continue  # a cell or organism measurement, not binding to BRD4
         try:
             claims.append(Claim(
                 compound_label=label, compound_name=None if name in ("-", "") else name,

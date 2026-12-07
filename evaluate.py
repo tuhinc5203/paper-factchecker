@@ -30,7 +30,7 @@ import re
 import pandas as pd
 
 import config
-from pipeline import (NOT_A_COMPOUND, image_table_refs, molecule_names, per_document_values, POTENCY_TYPES, Claim, chembl_get_all, chunk_paper, compare_same_paper,
+from pipeline import (NOT_A_COMPOUND, cell_context, image_table_refs, molecule_names, per_document_values, POTENCY_TYPES, Claim, chembl_get_all, chunk_paper, compare_same_paper,
                       consistent, from_other_protein, lookup_chembl, names_other_protein, parse_reply,
                       parse_value, resolve_claims, run_agent, to_nm, type_family)
 
@@ -421,7 +421,7 @@ def regex_extract(location: str, chunk: str) -> list[Claim]:
                 parsed = parse_value(cells[i])
                 unit = re.search(UNIT_RE, h) or unit_all
                 kind = norm_type(t.group(1))
-                if not parsed or (not kind.startswith("p") and not unit):
+                if not parsed or (not kind.startswith("p") and not unit) or cell_context(row, cells[i], chunk):
                     continue
                 domain = "BD1" if re.search(r"BD1|\(1\)", h) else "BD2" if re.search(r"BD2|\(2\)", h) else "unspecified"
                 try:
@@ -439,7 +439,8 @@ def regex_extract(location: str, chunk: str) -> list[Claim]:
         for m in pattern.finditer(sentence):
             label, kind, value_text, unit = m.group(1), norm_type(m.group(2)), m.group(3).strip(), m.group(4)
             parsed = parse_value(value_text)
-            if not parsed or NOT_A_COMPOUND.fullmatch(label) or from_other_protein(sentence, value_text, chunk):
+            if not parsed or NOT_A_COMPOUND.fullmatch(label) or from_other_protein(sentence, value_text, chunk) \
+                    or cell_context(sentence, value_text, chunk):
                 continue
             domain = "BD1" if re.search(r"BD1|BRD4\(1\)", sentence) and not re.search(r"BD2|BRD4\(2\)", sentence) \
                 else "BD2" if re.search(r"BD2|BRD4\(2\)", sentence) and not re.search(r"BD1|BRD4\(1\)", sentence) else "unspecified"
