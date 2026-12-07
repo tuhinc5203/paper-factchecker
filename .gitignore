@@ -22,3 +22,6 @@ data/papers/images/*.gif
 
 # Run logs (contain local file paths)
 results/*_log.txt
+
+# draft labels (not hand-checked)
+eval/gold_draft_labels.csv
