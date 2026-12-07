@@ -151,6 +151,12 @@ Add `--skip-injection` to skip the error-injection model run.
 .venv/bin/streamlit run app.py
 ```
 
+**Label the gold set** (one claim at a time with the paper text beside it; answers save into `eval/gold_template.csv`, and `evaluate.py` scores them):
+
+```bash
+.venv/bin/streamlit run label_gold.py
+```
+
 **Change the target or the rules** in `config.py`: for example `TARGET = "PARP1"`, or the tolerances `SAME_PAPER_TOL` and `CROSS_PAPER_TOL`. The prompt and the protein filters are written for BRD4, so another target needs those adjusted too.
 
 ### Files
@@ -163,6 +169,7 @@ Add `--skip-injection` to skip the error-injection model run.
 | `config.py` | Target, tolerances, models, paths |
 | `results/flags.csv` | Every claim with its quote, ChEMBL match and flags |
 | `results/metrics.json` | All reported numbers |
+| `label_gold.py` | Page for labeling the gold set by hand |
 | `eval/gold_template.csv` | Claims to label by hand |
 
 Data: ChEMBL (CC BY-SA 3.0) and Europe PMC open-access papers. Models: Qwen3-4B and Qwen3-VL-4B-Instruct (Apache 2.0).

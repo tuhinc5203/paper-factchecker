@@ -342,8 +342,8 @@ def gold_template(flags: pd.DataFrame) -> dict:
     if path.exists():
         old = pd.read_csv(path)
         if old[["correct_extraction", "true_error"]].notna().any().any():
-            print(f"[gold] {path.name} already has answers; left unchanged")
-            return {"rows": int(len(old)), "answered": int(old.correct_extraction.notna().sum())}
+            print(f"[gold] {path.name} already has answers; scoring them")
+            return gold_score(old)
     grounded = flags[flags.grounded]
     mism = grounded[grounded.status == "mismatch"].sample(frac=1, random_state=SEED).head(30)
     rest = grounded.drop(mism.index)
@@ -361,6 +361,28 @@ def gold_template(flags: pd.DataFrame) -> dict:
     print(f"[gold] wrote {path.name}: {len(mism)} flagged + {len(rand)} random claims from {rand.pmcid.nunique()} papers")
     return {"rows": int(len(gold)), "flagged_mismatch": int(len(mism)), "random_claims": int(len(rand)),
             "random_claim_papers": int(rand.pmcid.nunique()), "answered": 0}
+
+
+def gold_score(gold: pd.DataFrame) -> dict:
+    """Score the hand labels: extraction precision on the random claims, and what the flagged
+    mismatches turned out to be. 'unclear' answers are counted but left out of the rates."""
+    gold = gold.fillna({"correct_extraction": "", "true_error": ""})
+    out = {"rows": int(len(gold)), "answered": int((gold.correct_extraction != "").sum())}
+    for name, part in gold.groupby("sample"):
+        ans = part.correct_extraction
+        yes, no = int((ans == "yes").sum()), int((ans == "no").sum())
+        res = {"answered": int((ans != "").sum()), "read_correctly": yes, "read_wrong": no,
+               "unclear": int((ans == "unclear").sum()),
+               "extraction_precision": round(yes / (yes + no), 3) if yes + no else None}
+        if name == "flagged_mismatch":
+            te = part.true_error
+            res["true_error_counts"] = {k: int(v) for k, v in te[te != ""].value_counts().items()}
+            decided = te[te.isin(["yes", "no - extraction error", "no - different measurement"])]
+            res["real_disagreement_rate"] = round(float((decided == "yes").mean()), 3) if len(decided) else None
+        out[name] = res
+    print(f"[gold] {out['answered']}/{out['rows']} answered: "
+          + "; ".join(f"{k} precision {v['extraction_precision']}" for k, v in out.items() if isinstance(v, dict)))
+    return out
 
 
 # ---------------------------------------------------------------- 5. regex baseline
